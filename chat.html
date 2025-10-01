@@ -1,0 +1,1684 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard-chat</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <link rel="shortcut icon" href="./img/logo-sm.png" type="image/x-icon" />
+    <script
+      src="https://kit.fontawesome.com/9712de7a57.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div class="wrap w-screen h-screen overflow-hidden relative">
+      <!--Header-->
+      <header class="bg-topbarBg dark:bg-darkbgtopbar py-4">
+        <div class="container flex justify-between items-center">
+          <div class="space-x-4 sm:space-x-8 xl:space-x-14 flex items-center">
+            <div class="logo flex items-center space-x-2">
+              <img
+                src="./img/logo-sm.png"
+                class="w-7 h-auto object-cover"
+                alt=""
+              />
+              <h1
+                class="text-lg font-bold text-white tracking-wide font-public hidden xl:inline-block"
+              >
+                RohaNoor
+              </h1>
+            </div>
+            <div class="flex items-center space-x-2">
+              <a href="#" id="megaMenu"
+                ><i
+                  class="fa-solid fa-bars text-lg p-2 bg-gray-600 border border-dashed text-white border-gray-500"
+                ></i
+              ></a>
+              <span
+                class="text-gray-400 text-sm tracking-wide font-public hidden md:inline-block"
+                >Mega Menu</span
+              >
+            </div>
+          </div>
+          <div class="flex items-center justify-around">
+            <ul
+              class="flex items-center space-x-2 min-[325px]:space-x-4 min-[390px]:space-x-5 sm:space-x-6 md:space-x-9"
+            >
+              <li>
+                <a href="#">
+                  <img
+                    src="./img/us.svg"
+                    class="w-5 h-auto object-cover rounded-md"
+                    alt=""
+                /></a>
+              </li>
+              <li
+                id="bell"
+                class="flex items-center after:content-['5'] relative after:absolute after:bg-red-400 after:animate-pingslow after:text-[11px] after:font-bold after:w-4 after:h-4 after:flex after:items-center text-xl after:justify-center after:text-white after:rounded-full after:-top-[50%] after:-right-[40%]"
+              >
+                <i
+                  class="fa-regular fa-bell hover:text-gray-300 transition-all cursor-pointer inline-block text-gray-400 opacity-75"
+                ></i>
+                <!--NOTIFICATON POP UP-->
+                <div
+                  class="absolute -bottom-[324px] z-50 shadow-sm min-w-[300px] rounded-md -right-[160px] bg-white dark:bg-darkbg py-4 overflow-hidden hidden"
+                  id="notificationBar"
+                >
+                  <div
+                    class="flex w-full justify-between items-center p-2 border-b border-gray-200 dark:border-gray-600"
+                  >
+                    <h2
+                      class="text-sm font-semibold text-headingColor tracking-wide dark:text-darkheading"
+                    >
+                      Notification
+                    </h2>
+                    <span
+                      class="bg-teal-300/30 py-1 px-2 rounded-md text-teal-500 text-xs tracking-tight block font-bold font-public dark:text-teal-100"
+                      >07 Notification</span
+                    >
+                  </div>
+                  <ul class="">
+                    <li
+                      class="p-2 bg-white hover:bg-gray-200 dark:bg-darkbg group transition-all dark:hover:bg-gray-800"
+                    >
+                      <a
+                        href="#"
+                        class="inline-flex justify-between items-center relative"
+                      >
+                        <div class="relative shrink-0">
+                          <img
+                            src="./img/user-2.jpg"
+                            class="w-10 h-10 rounded-full object-cover"
+                            loading="lazy"
+                            alt=""
+                          />
+                          <span
+                            class="absolute -right-2 -top-2 text-white bg-teal-500 w-5 h-5 border border-white rounded-full text-xs inline-flex items-center justify-center"
+                          >
+                            <i class="fa-regular fa-bell"></i>
+                          </span>
+                        </div>
+                        <div class="ml-3">
+                          <p
+                            class="text-sm text-headingColor dark:text-darkheading tracking-tight font-nunito font-semibold leading-4"
+                          >
+                            Emily Johnson
+                            <span class="text-gray-400"
+                              >commented on a task in Design</span
+                            >
+                            Sprint
+                          </p>
+                          <span
+                            class="text-wide text-gray-400 text-xs tracking-wide -pt-3 dark:text-darknormaltext"
+                            >6 minutes ago</span
+                          >
+                        </div>
+
+                        <div class="w-6">
+                          <span
+                            class="bg-gray-200 text-teal-500 text-sm w-6 h-6 hidden rounded-full group-hover:flex group-hover:bg-white transition-all justify-center items-center shrink-0"
+                            ><i
+                              class="fa-solid fa-xmark hidden group-hover:block"
+                            ></i
+                          ></span>
+                        </div>
+                      </a>
+                    </li>
+                    <li
+                      class="p-2 bg-white hover:bg-gray-200 dark:bg-darkbg group transition-all dark:hover:bg-gray-800"
+                    >
+                      <a
+                        href="#"
+                        class="inline-flex justify-between items-center relative"
+                      >
+                        <div class="relative shrink-0">
+                          <img
+                            src="./img/user-3.jpg"
+                            class="w-10 h-10 rounded-full object-cover"
+                            loading="lazy"
+                            alt=""
+                          />
+                          <span
+                            class="absolute -right-2 -top-2 text-white bg-teal-500 w-5 h-5 border border-white rounded-full text-xs inline-flex items-center justify-center"
+                          >
+                            <i class="fa-regular fa-bell"></i>
+                          </span>
+                        </div>
+                        <div class="ml-3">
+                          <p
+                            class="text-sm text-headingColor tracking-tight font-nunito font-semibold leading-4 dark:text-darkheading"
+                          >
+                            Emily Johnson
+                            <span class="text-gray-400"
+                              >commented on a task in Design</span
+                            >
+                            Sprint
+                          </p>
+                          <span
+                            class="text-wide text-gray-400 text-xs tracking-wide -pt-3 dark:text-darknormaltext"
+                            >18 minutes ago</span
+                          >
+                        </div>
+
+                        <div class="w-6">
+                          <span
+                            class="bg-gray-200 text-teal-500 text-sm w-6 h-6 hidden rounded-full group-hover:flex group-hover:bg-white transition-all justify-center items-center shrink-0"
+                            ><i
+                              class="fa-solid fa-xmark hidden group-hover:block"
+                            ></i
+                          ></span>
+                        </div>
+                      </a>
+                    </li>
+                    <li
+                      class="p-2 bg-white hover:bg-gray-200 dark:bg-darkbg group transition-all dark:hover:bg-gray-800"
+                    >
+                      <a
+                        href="#"
+                        class="inline-flex justify-between items-center relative"
+                      >
+                        <div class="relative shrink-0">
+                          <img
+                            src="./img/user-5.jpg"
+                            class="w-10 h-10 rounded-full object-cover"
+                            loading="lazy"
+                            alt=""
+                          />
+                          <span
+                            class="absolute -right-2 -top-2 text-white bg-teal-500 w-5 h-5 border border-white rounded-full text-xs inline-flex items-center justify-center"
+                          >
+                            <i class="fa-regular fa-bell"></i>
+                          </span>
+                        </div>
+                        <div class="ml-3">
+                          <p
+                            class="text-sm text-headingColor tracking-tight font-nunito font-semibold leading-4 dark:text-darkheading"
+                          >
+                            Emily Johnson
+                            <span class="text-gray-400"
+                              >commented on a task in Design</span
+                            >
+                            Sprint
+                          </p>
+                          <span
+                            class="text-wide text-gray-400 text-xs tracking-wide -pt-3 dark:text-darknormaltext"
+                            >39 minutes ago</span
+                          >
+                        </div>
+
+                        <div class="w-6">
+                          <span
+                            class="bg-gray-200 text-teal-500 text-sm w-6 h-6 hidden rounded-full group-hover:flex group-hover:bg-white transition-all justify-center items-center shrink-0"
+                            ><i
+                              class="fa-solid fa-xmark hidden group-hover:block"
+                            ></i
+                          ></span>
+                        </div>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+              <li class="felx items-center text-xl">
+                <i
+                  class="fa-regular fa-circle-stop hover:text-gray-300 transition-all cursor-pointer inline-block text-gray-400"
+                ></i>
+              </li>
+              <li
+                class="felx items-center text-xl hover:text-gray-300 transition-all cursor-pointer inline-block text-gray-400 relative"
+                id="themeToggle"
+                onclick="themeTogglef()"
+              >
+                <i class="fa-regular fa-lightbulb"></i>
+                <div class="absolute top-0 bottom-0 bg-white"></div>
+              </li>
+              <li
+                class="felx items-center text-xl hover:text-gray-300 transition-all cursor-pointer text-gray-400 hidden sm:inline-block"
+                id="expandFullScreen"
+                onclick="expandFullScreenf()"
+              >
+                <i class="fa-solid fa-expand"></i>
+              </li>
+              <li
+                id="monochrome"
+                class="felx items-center text-xl hover:text-gray-300 transition-all cursor-pointer text-gray-400 hidden sm:inline-block"
+              >
+                <i class="fa-solid fa-palette"></i>
+              </li>
+              <li
+                id="userBtn"
+                class="felx items-center text-xl hover:text-gray-300 transition-all cursor-pointer inline-block text-gray-400 relative"
+              >
+                <img
+                  src="./img/user-1.jpg"
+                  class="w-9 h-9 inline-block rounded-full object-center"
+                  alt=""
+                />
+                <span
+                  class="text-base px-2 font-public font-semibold hidden md:inline-block"
+                  >Raziya</span
+                >
+                <span class="hidden md:inline-block"
+                  ><i class="fa-solid fa-angle-down text-sm"></i
+                ></span>
+
+                <!--User menu POP UP-->
+                <div
+                  class="absolute -bottom-[306px] z-50 shadow-sm min-w-[200px] rounded-md right-0 bg-white dark:bg-darkbg py-4 overflow-hidden hidden"
+                  id="userMenu"
+                >
+                  <ul class="w-full flex flex-col">
+                    <li
+                      class="py-2 px-4 bg-white text-gray-700 text-sm hover:bg-gray-200 dark:bg-darkbg transition-all dark:text-darkheading dark:hover:bg-gray-800"
+                    >
+                      Welcome back 👋!
+                    </li>
+                    <li
+                      class="py-2 px-4 bg-white text-sm hover:bg-gray-200 dark:bg-darkbg transition-all dark:hover:bg-gray-800"
+                    >
+                      <a
+                        href="#"
+                        class="inline-flex justify-between items-center relative space-x-3 text-gray-700 dark:text-darkheading"
+                      >
+                        <i class="fa-regular fa-user"></i> <span>Profile</span>
+                      </a>
+                    </li>
+                    <li
+                      class="py-2 px-4 bg-white text-sm hover:bg-gray-200 dark:bg-darkbg transition-all dark:hover:bg-gray-800"
+                    >
+                      <a
+                        href="#"
+                        class="inline-flex justify-between items-center relative space-x-3 text-gray-700 dark:text-darkheading"
+                      >
+                        <i class="fa-regular fa-bell"></i>
+                        <span>Notification</span>
+                      </a>
+                    </li>
+                    <li
+                      class="py-2 px-4 bg-white text-sm hover:bg-gray-200 dark:bg-darkbg transition-all dark:hover:bg-gray-800"
+                    >
+                      <a
+                        href="#"
+                        class="inline-flex justify-between items-center relative space-x-3 text-gray-700 dark:text-darkheading"
+                      >
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Acount Setting</span>
+                      </a>
+                    </li>
+                    <li
+                      class="py-2 px-4 bg-white text-sm hover:bg-gray-200 dark:bg-darkbg transition-all dark:hover:bg-gray-800"
+                    >
+                      <a
+                        href="#"
+                        class="inline-flex justify-between items-center relative space-x-3 text-gray-700 dark:text-darkheading"
+                      >
+                        <i class="fa-solid fa-headset"></i> <span>Support</span>
+                      </a>
+                    </li>
+                    <li
+                      class="py-2 px-4 bg-white text-sm hover:bg-gray-200 dark:bg-darkbg transition-all dark:hover:bg-gray-800"
+                    >
+                      <a
+                        href="#"
+                        class="inline-flex justify-between items-center relative space-x-3 text-gray-700 dark:text-darkheading"
+                      >
+                        <i class="fa-solid fa-lock"></i>
+                        <span>Lock Screen</span>
+                      </a>
+                    </li>
+                    <li
+                      class="py-2 px-4 bg-white text-sm hover:bg-gray-200 dark:bg-darkbg transition-all dark:hover:bg-gray-800"
+                    >
+                      <a
+                        href="#"
+                        class="inline-flex justify-between items-center relative space-x-3 text-gray-700 dark:text-darkheading"
+                      >
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                        <span>Log Out</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+
+              <li
+                class="felx items-center text-xl hover:text-gray-300 transition-all cursor-pointer hidden sm:inline-block text-gray-400"
+              >
+                <i class="fa-solid fa-gear animate-spinslow"></i>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="flex">
+        <!--SIDEBAR-->
+        <aside
+          class="p-6 w-1/5 h-screen overflow-y-auto bg-white pb-20 hidden lg:block dark:bg-darkbgtopbar dark:text-darkheading"
+        >
+          <ul class="w-full">
+            <!--ul header-->
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all expandIcon"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div class="">
+                  <span
+                    class="text-xs font-semibold uppercase font-nunito hover:text-btnbg text-graylist tracking-widest transition-all"
+                    >navigation</span
+                  >
+                </div>
+                <i
+                  class="fa-solid fa-xmark text-xl font-bold text-btnbg inline-block dark:hover:text-white transition-all min-[1024px]:hidden!"
+                  id="closeMenu"
+                ></i>
+              </a>
+            </li>
+            <!--general li-->
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span><i class="fa-solid fa-gauge text-sm"></i></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3 expandIcon"
+                    >Dashboard</span
+                  >
+                </div>
+                <span
+                  class="bg-[#1abc97] text-white inline-block px-1 rounded-md text-xs font-bold expandIcon"
+                  >02</span
+                >
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a
+                href="./landing.html"
+                class="flex justify-between items-center w-full"
+              >
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-solid fa-helicopter-symbol"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Landing Page</span
+                  >
+                </div>
+              </a>
+            </li>
+            <!--ul header APPS-->
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span
+                    class="text-xs font-semibold uppercase font-nunito hover:text-btnbg text-graylist tracking-widest transition-all"
+                    >apps</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a
+                href="chat.html"
+                class="flex justify-between items-center w-full"
+              >
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-message"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Chat</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-calendar"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Calendar</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-folder-open"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >File Manager</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-solid fa-cart-shopping"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Ecommerce</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-envelope"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Email</span
+                  >
+                </div>
+                <span
+                  class="bg-[#f1556c] text-white inline-block px-1 rounded-md text-xs font-semibold"
+                  >New</span
+                >
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-handshake"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >CRM</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-user"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Users</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-file-lines"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Invoice</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"><i class="fa-solid fa-wifi"></i></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Social Feed</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-life-ring"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Support Center</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"><i class="fa-solid fa-key"></i></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >API Keys</span
+                  >
+                </div>
+              </a>
+            </li>
+            <!--ul header custom pages-->
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span
+                    class="text-xs font-semibold uppercase font-nunito hover:text-btnbg text-graylist tracking-widest transition-all"
+                    >custom pages</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-life-ring"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Pages</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-file"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Authentication</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"><i class="fa-solid fa-bug"></i></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Eroor Pages</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+
+            <!--ul header layout pages-->
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span
+                    class="text-xs font-semibold uppercase font-nunito hover:text-btnbg text-graylist tracking-widest transition-all"
+                    >Layout</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-solid fa-border-all"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Layout Options</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-file"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Sidebars</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"><i class="fa-solid fa-bug"></i></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Topbars</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <!--ul header Components-->
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span
+                    class="text-xs font-semibold uppercase font-nunito hover:text-btnbg text-graylist tracking-widest transition-all"
+                    >components</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-solid fa-building-columns"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Base UI</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-solid fa-border-all"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Miscellaneous</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-solid fa-arrow-up-wide-short"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Widgets</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-solid fa-chart-line"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Charts</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-brands fa-wpforms"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Froms</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-solid fa-table-list"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Tables</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-lemon"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Icons</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"><i class="fa-regular fa-map"></i></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Maps</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <!--ul header Components-->
+
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span
+                    class="text-xs font-semibold uppercase font-nunito hover:text-btnbg text-graylist tracking-widest transition-all"
+                    >Menu Items</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-id-card"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Menu Levels</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+          </ul>
+        </aside>
+        <!--Main Area-->
+        <div
+          class="w-full lg:w-4/5 bg-gray-200 p-6 h-screen overflow-y-auto pb-20 dark:bg-[#1b1b1b]"
+        >
+          <!--Dashboard top bar-->
+          <div class="flex justify-between items-center">
+            <h4
+              class="tracking-wide text-headingColor text-xl font-semibold font-public dark:text-darkheading"
+            >
+              Chat
+            </h4>
+            <div
+              class="font-nunito tracking-wide text-base space-x-2 flex items-center"
+            >
+              <span class="text-gray-800 font-semibold dark:text-darkheading"
+                >Ubold</span
+              ><i class="fa-solid fa-angle-right text-gray-500"></i
+              ><span class="text-gray-500">Apps</span>
+              <i class="fa-solid fa-angle-right text-gray-500"></i
+              ><span class="text-gray-500">Chat</span>
+            </div>
+          </div>
+
+          <!--Chat container list -->
+          <div class="grid grid-cols-3 gap-3 mt-5 h-[90%] relative">
+            <!--Chat List-->
+            <div
+              id="chatList"
+              class="bg-white dark:bg-darkbg rounded-md py-3 hidden lg:block overflow-y-scroll h-[55%] absolute -left-[120%] lg:static lg:left-0 lg:top-0 top-0 transition-all duration-300 z-50"
+            >
+              <form
+                action="#"
+                class="p-3 border-b border-dashed border-gray-300 grid grid-cols-6 gap-2"
+              >
+                <div class="relative col-span-5">
+                  <i
+                    class="fa-brands fa-sistrix absolute left-[2%] bottom-[25%] px-1 bg-lightrgb dark:bg-darkbgtopbar hover:text-white transition-all text-xl inline-block text-graysubtext"
+                  ></i>
+                  <input
+                    type="text"
+                    placeholder="Search here"
+                    class="text-sm text-headingColor placeholder:text-gray-500 pl-9 outlilne-0 border-0 rounded-sm h-11 inline-block w-full bg-lightrgb dark:bg-darkbgtopbar font-semibold placeholder:font-semibold focus:outline-btnbg/50"
+                  />
+                </div>
+                <button
+                  class="inline-block text-white bg-darkbg dark:bg-gray-700 p-2 rounded-md"
+                >
+                  <a href="#"><i class="fa-regular fa-pen-to-square"></i></a>
+                </button>
+              </form>
+              <!--Chat List Menu-->
+              <ul class="pt-2 w-full px-1">
+                <li
+                  class="hover:bg-lightrgb dark:bg-darkbg dark:hover:bg-gray-800 px-3 py-2 rounded-md flex cursor-pointer"
+                >
+                  <div class="flex items-center w-[80%] truncate">
+                    <img
+                      src="./img/user-1.jpg"
+                      class="w-9 h-9 mask-circle object-cover mr-2 rounded-full"
+                      alt=""
+                    />
+                    <div class="">
+                      <h2
+                        class="text-headingColor text-sm tracking-wide dark:text-darkheading"
+                      >
+                        Ava Thomson
+                      </h2>
+                      <p
+                        class="text-xs font-light text-graysubtext tracking-tight truncate dark:text-darknormaltext"
+                      >
+                        I'll send the Invoice by email Lorem ipsum dolor sit.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="w-[20%] flex flex-col space-y-1 items-end">
+                    <span
+                      class="text-graysubtext text-xs font-semibold tracking-tight dark:text-darknormaltext"
+                      >Just Now</span
+                    >
+                    <span
+                      class="bg-btnbg p-1 text-xs rounded-full shrink-0 text-white"
+                      >2</span
+                    >
+                  </div>
+                </li>
+                <li
+                  class="hover:bg-lightrgb px-3 py-2 rounded-md flex cursor-pointer dark:bg-darkbg dark:hover:bg-gray-800"
+                >
+                  <div class="flex items-center w-[80%] truncate">
+                    <img
+                      src="./img/user-2.jpg"
+                      class="w-9 h-9 mask-circle object-cover mr-2 rounded-full"
+                      alt=""
+                    />
+                    <div class="">
+                      <h2
+                        class="text-headingColor text-sm tracking-wide dark:text-darkheading"
+                      >
+                        Mahim Mosd
+                      </h2>
+                      <p
+                        class="text-xs font-light text-graysubtext tracking-tight truncate dark:text-darknormaltext"
+                      >
+                        I'll send the Invoice by email Lorem ipsum dolor sit.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="w-[20%] flex flex-col space-y-1 items-end">
+                    <span
+                      class="text-graysubtext text-xs font-semibold tracking-tight"
+                      >4 Min</span
+                    >
+                    <span
+                      class="bg-btnbg p-1 text-xs rounded-full shrink-0 text-white"
+                      >4</span
+                    >
+                  </div>
+                </li>
+                <li
+                  class="hover:bg-lightrgb px-3 py-2 rounded-md flex cursor-pointer dark:bg-darkbg dark:hover:bg-gray-800"
+                >
+                  <div class="flex items-center w-[80%] truncate">
+                    <img
+                      src="./img/user-3.jpg"
+                      class="w-9 h-9 mask-circle object-cover mr-2 rounded-full"
+                      alt=""
+                    />
+                    <div class="">
+                      <h2
+                        class="text-headingColor text-sm tracking-wide dark:text-darkheading"
+                      >
+                        John Doe
+                      </h2>
+                      <p
+                        class="text-xs font-light text-graysubtext tracking-tight truncate dark:text-darknormaltext"
+                      >
+                        I'll send the Invoice by email Lorem ipsum dolor sit.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="w-[20%] flex flex-col space-y-1 items-end">
+                    <span
+                      class="text-graysubtext text-xs font-semibold tracking-tight"
+                      >30 Min</span
+                    >
+                    <span
+                      class="bg-btnbg p-1 text-xs rounded-full shrink-0 text-white"
+                      >1</span
+                    >
+                  </div>
+                </li>
+                <li
+                  class="hover:bg-lightrgb px-3 py-2 rounded-md flex cursor-pointer dark:bg-darkbg dark:hover:bg-gray-800"
+                >
+                  <div class="flex items-center w-[80%] truncate">
+                    <img
+                      src="./img/user-4.jpg"
+                      class="w-9 h-9 mask-circle object-cover mr-2 rounded-full"
+                      alt=""
+                    />
+                    <div class="">
+                      <h2
+                        class="text-headingColor text-sm tracking-wide dark:text-darkheading"
+                      >
+                        Riyan
+                      </h2>
+                      <p
+                        class="text-xs font-light text-graysubtext tracking-tight truncate dark:text-darknormaltext"
+                      >
+                        I'll send the Invoice by email Lorem ipsum dolor sit.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="w-[20%] flex flex-col space-y-1 items-end">
+                    <span
+                      class="text-graysubtext text-xs font-semibold tracking-tight"
+                      >3 jun</span
+                    >
+                  </div>
+                </li>
+                <li
+                  class="hover:bg-lightrgb px-3 py-2 rounded-md flex cursor-pointer dark:bg-darkbg dark:hover:bg-gray-800"
+                >
+                  <div class="flex items-center w-[80%] truncate">
+                    <img
+                      src="./img/user-5.jpg"
+                      class="w-9 h-9 mask-circle object-cover mr-2 rounded-full"
+                      alt=""
+                    />
+                    <div class="">
+                      <h2
+                        class="text-headingColor text-sm tracking-wide dark:text-darkheading"
+                      >
+                        Iklas
+                      </h2>
+                      <p
+                        class="text-xs font-light text-graysubtext tracking-tight truncate dark:text-darknormaltext"
+                      >
+                        I'll send the Invoice by email Lorem ipsum dolor sit.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="w-[20%] flex flex-col space-y-1 items-end">
+                    <span
+                      class="text-graysubtext text-xs font-semibold tracking-tight"
+                      >18 apr</span
+                    >
+                  </div>
+                </li>
+                <li
+                  class="hover:bg-lightrgb px-3 py-2 rounded-md flex cursor-pointer dark:bg-darkbg dark:hover:bg-gray-800"
+                >
+                  <div class="flex items-center w-[80%] truncate">
+                    <img
+                      src="./img/user-6.jpg"
+                      class="w-9 h-9 mask-circle object-cover mr-2 rounded-full"
+                      alt=""
+                    />
+                    <div class="">
+                      <h2
+                        class="text-headingColor text-sm tracking-wide dark:text-darkheading"
+                      >
+                        Elon Mus
+                      </h2>
+                      <p
+                        class="text-xs font-light text-graysubtext tracking-tight truncate dark:text-darknormaltext"
+                      >
+                        I'll send the Invoice by email Lorem ipsum dolor sit.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="w-[20%] flex flex-col space-y-1 items-end">
+                    <span
+                      class="text-graysubtext text-xs font-semibold tracking-tight"
+                      >25 Jul</span
+                    >
+                  </div>
+                </li>
+                <li
+                  class="hover:bg-lightrgb px-3 py-2 rounded-md flex cursor-pointer dark:bg-darkbg dark:hover:bg-gray-800"
+                >
+                  <div class="flex items-center w-[80%] truncate">
+                    <img
+                      src="./img/user-7.jpg"
+                      class="w-9 h-9 mask-circle object-cover mr-2 rounded-full"
+                      alt=""
+                    />
+                    <div class="">
+                      <h2
+                        class="text-headingColor text-sm tracking-wide dark:text-darkheading"
+                      >
+                        Mark Rind
+                      </h2>
+                      <p
+                        class="text-xs font-light text-graysubtext tracking-tight truncate dark:text-darknormaltext"
+                      >
+                        I'll send the Invoice by email Lorem ipsum dolor sit.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="w-[20%] flex flex-col space-y-1 items-end">
+                    <span
+                      class="text-graysubtext text-xs font-semibold tracking-tight"
+                      >12 Apr</span
+                    >
+                    <span
+                      class="bg-btnbg p-1 text-xs rounded-full shrink-0 text-white"
+                      >1</span
+                    >
+                  </div>
+                </li>
+                <li
+                  class="hover:bg-lightrgb px-3 py-2 rounded-md flex cursor-pointer dark:bg-darkbg dark:hover:bg-gray-800"
+                >
+                  <div class="flex items-center w-[80%] truncate">
+                    <img
+                      src="./img/user-3.jpg"
+                      class="w-9 h-9 mask-circle object-cover mr-2 rounded-full"
+                      alt=""
+                    />
+                    <div class="">
+                      <h2
+                        class="text-headingColor text-sm tracking-wide dark:text-darkheading"
+                      >
+                        John Doe
+                      </h2>
+                      <p
+                        class="text-xs font-light text-graysubtext tracking-tight truncate dark:text-darknormaltext"
+                      >
+                        I'll send the Invoice by email Lorem ipsum dolor sit.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="w-[20%] flex flex-col space-y-1 items-end">
+                    <span
+                      class="text-graysubtext text-xs font-semibold tracking-tight"
+                      >30 Min</span
+                    >
+                    <span
+                      class="bg-btnbg p-1 text-xs rounded-full shrink-0 text-white"
+                      >1</span
+                    >
+                  </div>
+                </li>
+                <li
+                  class="hover:bg-lightrgb px-3 py-2 rounded-md flex cursor-pointer dark:bg-darkbg dark:hover:bg-gray-800"
+                >
+                  <div class="flex items-center w-[80%] truncate">
+                    <img
+                      src="./img/user-4.jpg"
+                      class="w-9 h-9 mask-circle object-cover mr-2 rounded-full"
+                      alt=""
+                    />
+                    <div class="">
+                      <h2
+                        class="text-headingColor text-sm tracking-wide dark:text-darkheading"
+                      >
+                        Riyan
+                      </h2>
+                      <p
+                        class="text-xs font-light text-graysubtext tracking-tight truncate dark:text-darknormaltext"
+                      >
+                        I'll send the Invoice by email Lorem ipsum dolor sit.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="w-[20%] flex flex-col space-y-1 items-end">
+                    <span
+                      class="text-graysubtext text-xs font-semibold tracking-tight"
+                      >3 jun</span
+                    >
+                  </div>
+                </li>
+                <li
+                  class="hover:bg-lightrgb px-3 py-2 rounded-md flex cursor-pointer dark:bg-darkbg dark:hover:bg-gray-800"
+                >
+                  <div class="flex items-center w-[80%] truncate">
+                    <img
+                      src="./img/user-5.jpg"
+                      class="w-9 h-9 mask-circle object-cover mr-2 rounded-full"
+                      alt=""
+                    />
+                    <div class="">
+                      <h2
+                        class="text-headingColor text-sm tracking-wide dark:text-darkheading"
+                      >
+                        Iklas Khan
+                      </h2>
+                      <p
+                        class="text-xs font-light text-graysubtext tracking-tight truncate dark:text-darknormaltext"
+                      >
+                        I'll send the Invoice by email Lorem ipsum dolor sit.
+                      </p>
+                    </div>
+                  </div>
+                  <div class="w-[20%] flex flex-col space-y-1 items-end">
+                    <span
+                      class="text-graysubtext text-xs font-semibold tracking-tight"
+                      >18 apr</span
+                    >
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <!--Conversation-->
+            <div
+              class="col-span-5 lg:col-span-2 bg-white dark:bg-darkbg py-3 rounded-md h-[55%]"
+            >
+              <!--Conversation Heading-->
+              <div
+                class="flex justify-between items-center py-2 px-3 border-b border-dashed border-gray-300"
+              >
+                <div class="px-5 flex gap-x-4">
+                  <div
+                    id="chatListOpenBtn"
+                    class="inline-flex shrink-0 cursor-pointer items-center px-3 py-2 rounded-md text-headingColor text-sm border lg:hidden border-gray-200 hover:border-btnbg dark:text-gray-300 hover:text-btnbg dark:hover:text-btnbg transition-alllg:hidden"
+                  >
+                    <i class="fa-solid fa-bars"></i>
+                  </div>
+                  <div class="space-y-2">
+                    <h1
+                      class="text-headingColor tracking-wide text-base cursor-pointer font-semibold hover:text-btnbg transition-all dark:text-gray-200 dark:hover:text-btnbg"
+                    >
+                      Ava Thomson
+                    </h1>
+                    <div class="flex items-center">
+                      <span
+                        class="h-3 w-3 rounded-full bg-[#1abc9c] inline-block"
+                      ></span
+                      ><span class="text-graysubtext text-sm tracking-wide ml-2"
+                        >Active</span
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="space-x-3">
+                  <a
+                    href="#"
+                    class="inline-block px-3 py-2 rounded-md text-headingColor text-sm border border-gray-200 hover:border-btnbg dark:text-gray-300 hover:text-btnbg dark:hover:text-btnbg transition-all"
+                    ><i class="fa-solid fa-video"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="inline-block px-3 py-2 rounded-md text-headingColor text-sm border border-gray-200 hover:border-btnbg dark:text-gray-300 hover:text-btnbg dark:hover:text-btnbg transition-all"
+                    ><i class="fa-solid fa-phone"></i
+                  ></a>
+                  <a
+                    href="#"
+                    class="inline-flex justify-center px-3 py-2 rounded-md text-headingColor text-sm border border-gray-200 hover:border-btnbg dark:text-gray-300 hover:text-btnbg dark:hover:text-btnbg transition-all w-10"
+                    ><i class="fa-solid fa-ellipsis-vertical"></i>
+                  </a>
+                </div>
+              </div>
+
+              <!--Conversatoin Body-->
+              <ul
+                id="blur"
+                class="px-5 mt-5 space-y-2 relative overflow-y-scroll h-[70%]"
+              >
+                <li class="flex">
+                  <img
+                    src="./img/user-1.jpg"
+                    class="w-10 h-10 rounded-full object-cover mr-3"
+                    loading="lazy"
+                    alt=""
+                  />
+                  <div>
+                    <p
+                      class="text-headingColor tracking-wide text-sm bg-[#fef4e4] px-5 py-3 rounded-md dark:bg-[#f7b84b77] dark:text-darkheading font-semibold"
+                    >
+                      Hey! Are you available for a quick call? 📞
+                    </p>
+                    <span
+                      class="dark:text-[#8391a2] text-xs tracking-wide text-graysubtext mt-1 inline-block"
+                      ><i class="fa-regular fa-clock"></i> 8.55 am</span
+                    >
+                  </div>
+                </li>
+                <li class="flex justify-end">
+                  <img
+                    src="./img/user-2.jpg"
+                    class="w-10 h-10 rounded-full object-cover ml-3 order-2"
+                    loading="lazy"
+                    alt=""
+                  />
+                  <div class="order-1">
+                    <p
+                      class="text-headingColor tracking-wide text-sm bg-[#e3f5fb] px-5 py-3 rounded-md dark:bg-[#43bfe533] dark:text-[#aab8c5] font-semibold"
+                    >
+                      Sure, give me 5 minutes. Just wrapping something up.
+                    </p>
+                    <p
+                      class="dark:text-[#8391a2] text-xs tracking-wide text-graysubtext flex justify-end mt-1 items-center space-x-1"
+                    >
+                      <i class="fa-regular fa-clock"></i><span> 8.57 am</span>
+                    </p>
+                  </div>
+                </li>
+                <li class="flex">
+                  <img
+                    src="./img/user-1.jpg"
+                    class="w-10 h-10 rounded-full object-cover mr-3"
+                    loading="lazy"
+                    alt=""
+                  />
+                  <div>
+                    <p
+                      class="text-headingColor tracking-wide text-sm bg-[#fef4e4] px-5 py-3 rounded-md dark:bg-[#f7b84b77] dark:text-darkheading font-semibold"
+                    >
+                      Hey! Are you available for a quick call? 📞
+                    </p>
+                    <span
+                      class="dark:text-[#8391a2] text-xs tracking-wide text-graysubtext mt-1 inline-block"
+                      ><i class="fa-regular fa-clock"></i> 8.55 am</span
+                    >
+                  </div>
+                </li>
+                <li class="flex justify-end">
+                  <img
+                    src="./img/user-2.jpg"
+                    class="w-10 h-10 rounded-full object-cover ml-3 order-2"
+                    loading="lazy"
+                    alt=""
+                  />
+                  <div class="order-1">
+                    <p
+                      class="text-headingColor tracking-wide text-sm bg-[#e3f5fb] px-5 py-3 rounded-md dark:bg-[#43bfe533] dark:text-[#aab8c5] font-semibold"
+                    >
+                      Sure, give me 5 minutes. Just wrapping something up.
+                    </p>
+                    <p
+                      class="dark:text-[#8391a2] text-xs tracking-wide text-graysubtext flex justify-end mt-1 items-center space-x-1"
+                    >
+                      <i class="fa-regular fa-clock"></i><span> 8.57 am</span>
+                    </p>
+                  </div>
+                </li>
+                <li class="flex">
+                  <img
+                    src="./img/user-1.jpg"
+                    class="w-10 h-10 rounded-full object-cover mr-3"
+                    loading="lazy"
+                    alt=""
+                  />
+                  <div>
+                    <p
+                      class="text-headingColor tracking-wide text-sm bg-[#fef4e4] px-5 py-3 rounded-md dark:bg-[#f7b84b77] dark:text-darkheading font-semibold"
+                    >
+                      Hey! Are you available for a quick call? 📞
+                    </p>
+                    <span
+                      class="dark:text-[#8391a2] text-xs tracking-wide text-graysubtext mt-1 inline-block"
+                      ><i class="fa-regular fa-clock"></i> 8.55 am</span
+                    >
+                  </div>
+                </li>
+                <li class="flex justify-end">
+                  <img
+                    src="./img/user-2.jpg"
+                    class="w-10 h-10 rounded-full object-cover ml-3 order-2"
+                    loading="lazy"
+                    alt=""
+                  />
+                  <div class="order-1">
+                    <p
+                      class="text-headingColor tracking-wide text-sm bg-[#e3f5fb] px-5 py-3 rounded-md dark:bg-[#43bfe533] dark:text-[#aab8c5] font-semibold"
+                    >
+                      Sure, give me 5 minutes. Just wrapping something up.
+                    </p>
+                    <p
+                      class="dark:text-[#8391a2] text-xs tracking-wide text-graysubtext flex justify-end mt-1 items-center space-x-1"
+                    >
+                      <i class="fa-regular fa-clock"></i><span> 8.57 am</span>
+                    </p>
+                  </div>
+                </li>
+                <li class="flex">
+                  <img
+                    src="./img/user-1.jpg"
+                    class="w-10 h-10 rounded-full object-cover mr-3"
+                    loading="lazy"
+                    alt=""
+                  />
+                  <div>
+                    <p
+                      class="text-headingColor tracking-wide text-sm bg-[#fef4e4] px-5 py-3 rounded-md dark:bg-[#f7b84b77] dark:text-darkheading font-semibold"
+                    >
+                      Hey! Are you available for a quick call? 📞
+                    </p>
+                    <span
+                      class="dark:text-[#8391a2] text-xs tracking-wide text-graysubtext mt-1 inline-block"
+                      ><i class="fa-regular fa-clock"></i> 8.55 am</span
+                    >
+                  </div>
+                </li>
+                <li class="flex justify-end">
+                  <img
+                    src="./img/user-2.jpg"
+                    class="w-10 h-10 rounded-full object-cover ml-3 order-2"
+                    loading="lazy"
+                    alt=""
+                  />
+                  <div class="order-1">
+                    <p
+                      class="text-headingColor tracking-wide text-sm bg-[#e3f5fb] px-5 py-3 rounded-md dark:bg-[#43bfe533] dark:text-[#aab8c5] font-semibold"
+                    >
+                      Sure, give me 5 minutes. Just wrapping something up.
+                    </p>
+                    <p
+                      class="dark:text-[#8391a2] text-xs tracking-wide text-graysubtext flex justify-end mt-1 items-center space-x-1"
+                    >
+                      <i class="fa-regular fa-clock"></i><span> 8.57 am</span>
+                    </p>
+                  </div>
+                </li>
+                <li class="flex">
+                  <img
+                    src="./img/user-1.jpg"
+                    class="w-10 h-10 rounded-full object-cover mr-3"
+                    loading="lazy"
+                    alt=""
+                  />
+                  <div>
+                    <p
+                      class="text-headingColor tracking-wide text-sm bg-[#fef4e4] px-5 py-3 rounded-md dark:bg-[#f7b84b77] dark:text-darkheading font-semibold"
+                    >
+                      Hey! Are you available for a quick call? 📞
+                    </p>
+                    <span
+                      class="dark:text-[#8391a2] text-xs tracking-wide text-graysubtext mt-1 inline-block"
+                      ><i class="fa-regular fa-clock"></i> 8.55 am</span
+                    >
+                  </div>
+                </li>
+                <li class="flex justify-end">
+                  <img
+                    src="./img/user-2.jpg"
+                    class="w-10 h-10 rounded-full object-cover ml-3 order-2"
+                    loading="lazy"
+                    alt=""
+                  />
+                  <div class="order-1">
+                    <p
+                      class="text-headingColor tracking-wide text-sm bg-[#e3f5fb] px-5 py-3 rounded-md dark:bg-[#43bfe533] dark:text-[#aab8c5] font-semibold"
+                    >
+                      Sure, give me 5 minutes. Just wrapping something up.
+                    </p>
+                    <p
+                      class="dark:text-[#8391a2] text-xs tracking-wide text-graysubtext flex justify-end mt-1 items-center space-x-1"
+                    >
+                      <i class="fa-regular fa-clock"></i><span> 8.57 am</span>
+                    </p>
+                  </div>
+                </li>
+              </ul>
+              <div
+                class="w-full py-3 border-t border-dashed border-gray-300 grid grid-cols-6 gap-x-3 px-2 lg:px-4"
+              >
+                <div class="relative col-span-5">
+                  <i
+                    class="fa-regular fa-message absolute left-[2%] bottom-[25%] px-1 bg-lightrgb dark:bg-darkbgtopbar hover:text-white transition-all text-xl inline-block text-graysubtext"
+                  ></i>
+                  <input
+                    type="text"
+                    placeholder="Enter your message here"
+                    class="text-sm text-headingColor placeholder:text-gray-500 pl-12 outlilne-0 border-0 rounded-sm h-12 inline-block w-full bg-lightrgb dark:bg-darkbgtopbar dark:text-gray-300 font-semibold placeholder:font-semibold focus:outline-btnbg/50"
+                  />
+                </div>
+                <button
+                  class="inline-block shrink-0 text-white bg-btnbg/80 hover:bg-btnbg transition-all dark:bg-gray-700 p-2 rounded-md"
+                >
+                  <a href="#"
+                    ><span class="hidden min-[600px]:inline-block mr-2"
+                      >Send</span
+                    ><i class="fa-regular fa-paper-plane rotate-45"></i
+                  ></a>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="index.js"></script>
+    <script>
+      const btn = document.getElementById('chatListOpenBtn');
+      const blur = document.getElementById('blur');
+      const chatList = document.getElementById('chatList');
+
+      btn.addEventListener('click', () => {
+        chatList.classList.toggle('!left-0');
+        chatList.classList.toggle('!block');
+        chatList.classList.toggle('!h-full');
+        blur.classList.toggle('!blur-[4px]');
+      });
+      // বাইরে ক্লিক করলে বন্ধ হবে
+      document.addEventListener('click', (e) => {
+        // Check if click is outside chatList and button
+        if (!chatList.contains(e.target) && !btn.contains(e.target)) {
+          // যদি chat list open থাকে তাহলে close করো
+          if (chatList.classList.contains('!block')) {
+            chatList.classList.remove('!left-0');
+            chatList.classList.remove('!block');
+            chatList.classList.remove('!h-full');
+            blur.classList.remove('!blur-[4px]');
+          }
+        }
+      });
+
+      // Chat list এর ভিতরে ক্লিক করলে বন্ধ হবে না
+      chatList.addEventListener('click', (e) => {
+        e.stopPropagation();
+      });
+
+      // Mobile menu
+      // Mobile Menu Toggle Functionality
+      const megaMenuBtn = document.getElementById('megaMenu');
+      const sidebar = document.querySelector('aside');
+      const mainArea = document.querySelector('.w-full.lg\\:w-4\\/5');
+      const header = document.querySelector('header');
+      const closeMenu = document.getElementById('closeMenu');
+
+      // Create overlay element for mobile
+      const overlay = document.createElement('div');
+      overlay.className =
+        'fixed inset-0 bg-black bg-opacity-50 z-40 hidden lg:hidden';
+      overlay.id = 'sidebarOverlay';
+      document.body.appendChild(overlay);
+
+      // Toggle sidebar function
+
+      function toggleSidebar() {
+        sidebar.classList.toggle('mobile-menu-open');
+        mainArea.classList.toggle('blur-content');
+        header.classList.toggle('blur-content');
+        document.body.classList.toggle('overflow-hidden');
+      }
+      // Add click event to mega menu button
+      if (megaMenuBtn) {
+        megaMenuBtn.addEventListener('click', function (e) {
+          e.preventDefault();
+          toggleSidebar();
+        });
+      }
+
+      // Close sidebar when clicking on blurred content
+      mainArea.addEventListener('click', function () {
+        if (this.classList.contains('blur-content')) {
+          toggleSidebar();
+        }
+      });
+
+      closeMenu.addEventListener('click', () => {
+        toggleSidebar();
+      });
+
+      // Close sidebar when clicking on blurred content
+      mainArea.addEventListener('click', function () {
+        if (this.classList.contains('blur-content')) {
+          toggleSidebar();
+        }
+      });
+
+      //show notificaton panel
+      function showNotificationPanel() {
+        const bell = document.getElementById('bell');
+        const panel = document.getElementById('notificationBar');
+        bell.addEventListener('click', () => {
+          panel.classList.toggle('hidden');
+        });
+      }
+      showNotificationPanel();
+
+      //monochrome effect on whole website
+      function monochromeEffect() {
+        const monoBtn = document.getElementById('monochrome');
+        const html = document.documentElement;
+        monoBtn.addEventListener('click', () => {
+          html.classList.toggle('grayscale');
+        });
+      }
+      monochromeEffect();
+      //Show userpanel
+      function showUserPanel() {
+        const userbtn = document.getElementById('userBtn');
+        const userMenu = document.getElementById('userMenu');
+        userbtn.addEventListener('click', () => {
+          userMenu.classList.toggle('hidden');
+        });
+      }
+      showUserPanel();
+    </script>
+  </body>
+</html>

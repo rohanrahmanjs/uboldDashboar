@@ -1,0 +1,2609 @@
+<!DOCTYPE html>
+<html lang="en" class="">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard-1</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <link rel="shortcut icon" href="./img/logo-sm.png" type="image/x-icon" />
+    <script
+      src="https://kit.fontawesome.com/9712de7a57.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <div class="wrap w-screen h-screen overflow-hidden relative">
+      <!--Header-->
+      <header class="bg-topbarBg dark:bg-darkbgtopbar py-4">
+        <div class="container flex justify-between items-center">
+          <div class="space-x-4 sm:space-x-8 xl:space-x-14 flex items-center">
+            <div class="logo flex items-center space-x-2">
+              <img
+                src="./img/logo-sm.png"
+                class="w-7 h-auto object-cover"
+                alt=""
+              />
+              <h1
+                class="text-lg font-bold text-white tracking-wide font-public hidden xl:inline-block"
+              >
+                RohaNoor
+              </h1>
+            </div>
+            <div class="flex items-center space-x-2">
+              <a href="#" id="megaMenu"
+                ><i
+                  class="fa-solid fa-bars text-lg p-2 bg-gray-600 border border-dashed text-white border-gray-500"
+                ></i
+              ></a>
+              <span
+                class="text-gray-400 text-sm tracking-wide font-public hidden md:inline-block"
+                >Mega Menu</span
+              >
+            </div>
+          </div>
+          <div class="flex items-center justify-around">
+            <ul
+              class="flex items-center space-x-2 min-[325px]:space-x-4 min-[390px]:space-x-5 sm:space-x-6 md:space-x-9"
+            >
+              <li>
+                <a href="#">
+                  <img
+                    src="./img/us.svg"
+                    class="w-5 h-auto object-cover rounded-md"
+                    alt=""
+                /></a>
+              </li>
+              <li
+                id="bell"
+                class="flex items-center after:content-['5'] relative after:absolute after:bg-red-400 after:animate-pingslow after:text-[11px] after:font-bold after:w-4 after:h-4 after:flex after:items-center text-xl after:justify-center after:text-white after:rounded-full after:-top-[50%] after:-right-[40%]"
+              >
+                <i
+                  class="fa-regular fa-bell hover:text-gray-300 transition-all cursor-pointer inline-block text-gray-400 opacity-75"
+                ></i>
+                <!--NOTIFICATON POP UP-->
+                <div
+                  class="absolute -bottom-[324px] z-50 shadow-sm min-w-[300px] rounded-md -right-[160px] bg-white dark:bg-darkbg py-4 overflow-hidden hidden"
+                  id="notificationBar"
+                >
+                  <div
+                    class="flex w-full justify-between items-center p-2 border-b border-gray-200 dark:border-gray-600"
+                  >
+                    <h2
+                      class="text-sm font-semibold text-headingColor tracking-wide dark:text-darkheading"
+                    >
+                      Notification
+                    </h2>
+                    <span
+                      class="bg-teal-300/30 py-1 px-2 rounded-md text-teal-500 text-xs tracking-tight block font-bold font-public dark:text-teal-100"
+                      >07 Notification</span
+                    >
+                  </div>
+                  <ul class="">
+                    <li
+                      class="p-2 bg-white hover:bg-gray-200 dark:bg-darkbg group transition-all dark:hover:bg-gray-800"
+                    >
+                      <a
+                        href="#"
+                        class="inline-flex justify-between items-center relative"
+                      >
+                        <div class="relative shrink-0">
+                          <img
+                            src="./img/user-2.jpg"
+                            class="w-10 h-10 rounded-full object-cover"
+                            loading="lazy"
+                            alt=""
+                          />
+                          <span
+                            class="absolute -right-2 -top-2 text-white bg-teal-500 w-5 h-5 border border-white rounded-full text-xs inline-flex items-center justify-center"
+                          >
+                            <i class="fa-regular fa-bell"></i>
+                          </span>
+                        </div>
+                        <div class="ml-3">
+                          <p
+                            class="text-sm text-headingColor dark:text-darkheading tracking-tight font-nunito font-semibold leading-4"
+                          >
+                            Emily Johnson
+                            <span class="text-gray-400"
+                              >commented on a task in Design</span
+                            >
+                            Sprint
+                          </p>
+                          <span
+                            class="text-wide text-gray-400 text-xs tracking-wide -pt-3 dark:text-darknormaltext"
+                            >6 minutes ago</span
+                          >
+                        </div>
+
+                        <div class="w-6">
+                          <span
+                            class="bg-gray-200 text-teal-500 text-sm w-6 h-6 hidden rounded-full group-hover:flex group-hover:bg-white transition-all justify-center items-center shrink-0"
+                            ><i
+                              class="fa-solid fa-xmark hidden group-hover:block"
+                            ></i
+                          ></span>
+                        </div>
+                      </a>
+                    </li>
+                    <li
+                      class="p-2 bg-white hover:bg-gray-200 dark:bg-darkbg group transition-all dark:hover:bg-gray-800"
+                    >
+                      <a
+                        href="#"
+                        class="inline-flex justify-between items-center relative"
+                      >
+                        <div class="relative shrink-0">
+                          <img
+                            src="./img/user-3.jpg"
+                            class="w-10 h-10 rounded-full object-cover"
+                            loading="lazy"
+                            alt=""
+                          />
+                          <span
+                            class="absolute -right-2 -top-2 text-white bg-teal-500 w-5 h-5 border border-white rounded-full text-xs inline-flex items-center justify-center"
+                          >
+                            <i class="fa-regular fa-bell"></i>
+                          </span>
+                        </div>
+                        <div class="ml-3">
+                          <p
+                            class="text-sm text-headingColor tracking-tight font-nunito font-semibold leading-4 dark:text-darkheading"
+                          >
+                            Emily Johnson
+                            <span class="text-gray-400"
+                              >commented on a task in Design</span
+                            >
+                            Sprint
+                          </p>
+                          <span
+                            class="text-wide text-gray-400 text-xs tracking-wide -pt-3 dark:text-darknormaltext"
+                            >18 minutes ago</span
+                          >
+                        </div>
+
+                        <div class="w-6">
+                          <span
+                            class="bg-gray-200 text-teal-500 text-sm w-6 h-6 hidden rounded-full group-hover:flex group-hover:bg-white transition-all justify-center items-center shrink-0"
+                            ><i
+                              class="fa-solid fa-xmark hidden group-hover:block"
+                            ></i
+                          ></span>
+                        </div>
+                      </a>
+                    </li>
+                    <li
+                      class="p-2 bg-white hover:bg-gray-200 dark:bg-darkbg group transition-all dark:hover:bg-gray-800"
+                    >
+                      <a
+                        href="#"
+                        class="inline-flex justify-between items-center relative"
+                      >
+                        <div class="relative shrink-0">
+                          <img
+                            src="./img/user-5.jpg"
+                            class="w-10 h-10 rounded-full object-cover"
+                            loading="lazy"
+                            alt=""
+                          />
+                          <span
+                            class="absolute -right-2 -top-2 text-white bg-teal-500 w-5 h-5 border border-white rounded-full text-xs inline-flex items-center justify-center"
+                          >
+                            <i class="fa-regular fa-bell"></i>
+                          </span>
+                        </div>
+                        <div class="ml-3">
+                          <p
+                            class="text-sm text-headingColor tracking-tight font-nunito font-semibold leading-4 dark:text-darkheading"
+                          >
+                            Emily Johnson
+                            <span class="text-gray-400"
+                              >commented on a task in Design</span
+                            >
+                            Sprint
+                          </p>
+                          <span
+                            class="text-wide text-gray-400 text-xs tracking-wide -pt-3 dark:text-darknormaltext"
+                            >39 minutes ago</span
+                          >
+                        </div>
+
+                        <div class="w-6">
+                          <span
+                            class="bg-gray-200 text-teal-500 text-sm w-6 h-6 hidden rounded-full group-hover:flex group-hover:bg-white transition-all justify-center items-center shrink-0"
+                            ><i
+                              class="fa-solid fa-xmark hidden group-hover:block"
+                            ></i
+                          ></span>
+                        </div>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+              <li class="felx items-center text-xl">
+                <i
+                  class="fa-regular fa-circle-stop hover:text-gray-300 transition-all cursor-pointer inline-block text-gray-400"
+                ></i>
+              </li>
+              <li
+                class="felx items-center text-xl hover:text-gray-300 transition-all cursor-pointer inline-block text-gray-400 relative"
+                id="themeToggle"
+                onclick="themeTogglef()"
+              >
+                <i class="fa-regular fa-lightbulb"></i>
+                <div class="absolute top-0 bottom-0 bg-white"></div>
+              </li>
+              <li
+                class="felx items-center text-xl hover:text-gray-300 transition-all cursor-pointer text-gray-400 hidden sm:inline-block"
+                id="expandFullScreen"
+                onclick="expandFullScreenf()"
+              >
+                <i class="fa-solid fa-expand"></i>
+              </li>
+              <li
+                id="monochrome"
+                class="felx items-center text-xl hover:text-gray-300 transition-all cursor-pointer text-gray-400 hidden sm:inline-block"
+              >
+                <i class="fa-solid fa-palette"></i>
+              </li>
+              <li
+                id="userBtn"
+                class="felx items-center text-xl hover:text-gray-300 transition-all cursor-pointer inline-block text-gray-400 relative"
+              >
+                <img
+                  src="./img/user-1.jpg"
+                  class="w-9 h-9 inline-block rounded-full object-center"
+                  alt=""
+                />
+                <span
+                  class="text-base px-2 font-public font-semibold hidden md:inline-block"
+                  >Raziya</span
+                >
+                <span class="hidden md:inline-block"
+                  ><i class="fa-solid fa-angle-down text-sm"></i
+                ></span>
+
+                <!--User menu POP UP-->
+                <div
+                  class="absolute -bottom-[306px] z-50 shadow-sm min-w-[200px] rounded-md right-0 bg-white dark:bg-darkbg py-4 overflow-hidden hidden"
+                  id="userMenu"
+                >
+                  <ul class="w-full flex flex-col">
+                    <li
+                      class="py-2 px-4 bg-white text-gray-700 text-sm hover:bg-gray-200 dark:bg-darkbg transition-all dark:text-darkheading dark:hover:bg-gray-800"
+                    >
+                      Welcome back 👋!
+                    </li>
+                    <li
+                      class="py-2 px-4 bg-white text-sm hover:bg-gray-200 dark:bg-darkbg transition-all dark:hover:bg-gray-800"
+                    >
+                      <a
+                        href="#"
+                        class="inline-flex justify-between items-center relative space-x-3 text-gray-700 dark:text-darkheading"
+                      >
+                        <i class="fa-regular fa-user"></i> <span>Profile</span>
+                      </a>
+                    </li>
+                    <li
+                      class="py-2 px-4 bg-white text-sm hover:bg-gray-200 dark:bg-darkbg transition-all dark:hover:bg-gray-800"
+                    >
+                      <a
+                        href="#"
+                        class="inline-flex justify-between items-center relative space-x-3 text-gray-700 dark:text-darkheading"
+                      >
+                        <i class="fa-regular fa-bell"></i>
+                        <span>Notification</span>
+                      </a>
+                    </li>
+                    <li
+                      class="py-2 px-4 bg-white text-sm hover:bg-gray-200 dark:bg-darkbg transition-all dark:hover:bg-gray-800"
+                    >
+                      <a
+                        href="#"
+                        class="inline-flex justify-between items-center relative space-x-3 text-gray-700 dark:text-darkheading"
+                      >
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Acount Setting</span>
+                      </a>
+                    </li>
+                    <li
+                      class="py-2 px-4 bg-white text-sm hover:bg-gray-200 dark:bg-darkbg transition-all dark:hover:bg-gray-800"
+                    >
+                      <a
+                        href="#"
+                        class="inline-flex justify-between items-center relative space-x-3 text-gray-700 dark:text-darkheading"
+                      >
+                        <i class="fa-solid fa-headset"></i> <span>Support</span>
+                      </a>
+                    </li>
+                    <li
+                      class="py-2 px-4 bg-white text-sm hover:bg-gray-200 dark:bg-darkbg transition-all dark:hover:bg-gray-800"
+                    >
+                      <a
+                        href="#"
+                        class="inline-flex justify-between items-center relative space-x-3 text-gray-700 dark:text-darkheading"
+                      >
+                        <i class="fa-solid fa-lock"></i>
+                        <span>Lock Screen</span>
+                      </a>
+                    </li>
+                    <li
+                      class="py-2 px-4 bg-white text-sm hover:bg-gray-200 dark:bg-darkbg transition-all dark:hover:bg-gray-800"
+                    >
+                      <a
+                        href="#"
+                        class="inline-flex justify-between items-center relative space-x-3 text-gray-700 dark:text-darkheading"
+                      >
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                        <span>Log Out</span>
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+
+              <li
+                class="felx items-center text-xl hover:text-gray-300 transition-all cursor-pointer hidden sm:inline-block text-gray-400"
+              >
+                <i class="fa-solid fa-gear animate-spinslow"></i>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </header>
+      <div class="flex">
+        <!--SIDEBAR-->
+        <aside
+          class="p-6 w-1/5 h-screen overflow-y-auto bg-white pb-20 hidden lg:block dark:bg-darkbgtopbar dark:text-darkheading"
+        >
+          <ul class="w-full">
+            <!--ul header-->
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all expandIcon"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div class="">
+                  <span
+                    class="text-xs font-semibold uppercase font-nunito hover:text-btnbg text-graylist tracking-widest transition-all"
+                    >navigation</span
+                  >
+                </div>
+                <i
+                  class="fa-solid fa-xmark text-xl font-bold text-btnbg inline-block dark:hover:text-white transition-all min-[1024px]:hidden!"
+                  id="closeMenu"
+                ></i>
+              </a>
+            </li>
+            <!--general li-->
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span><i class="fa-solid fa-gauge text-sm"></i></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3 expandIcon"
+                    >Dashboard</span
+                  >
+                </div>
+                <span
+                  class="bg-[#1abc97] text-white inline-block px-1 rounded-md text-xs font-bold expandIcon"
+                  >02</span
+                >
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a
+                href="./landing.html"
+                class="flex justify-between items-center w-full"
+              >
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-solid fa-helicopter-symbol"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Landing Page</span
+                  >
+                </div>
+              </a>
+            </li>
+            <!--ul header APPS-->
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span
+                    class="text-xs font-semibold uppercase font-nunito hover:text-btnbg text-graylist tracking-widest transition-all"
+                    >apps</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a
+                href="chat.html"
+                class="flex justify-between items-center w-full"
+              >
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-message"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Chat</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-calendar"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Calendar</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-folder-open"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >File Manager</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-solid fa-cart-shopping"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Ecommerce</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-envelope"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Email</span
+                  >
+                </div>
+                <span
+                  class="bg-[#f1556c] text-white inline-block px-1 rounded-md text-xs font-semibold"
+                  >New</span
+                >
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-handshake"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >CRM</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-user"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Users</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-file-lines"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Invoice</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"><i class="fa-solid fa-wifi"></i></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Social Feed</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-life-ring"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Support Center</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"><i class="fa-solid fa-key"></i></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >API Keys</span
+                  >
+                </div>
+              </a>
+            </li>
+            <!--ul header custom pages-->
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span
+                    class="text-xs font-semibold uppercase font-nunito hover:text-btnbg text-graylist tracking-widest transition-all"
+                    >custom pages</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-life-ring"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Pages</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-file"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Authentication</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"><i class="fa-solid fa-bug"></i></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Eroor Pages</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+
+            <!--ul header layout pages-->
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span
+                    class="text-xs font-semibold uppercase font-nunito hover:text-btnbg text-graylist tracking-widest transition-all"
+                    >Layout</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-solid fa-border-all"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Layout Options</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-file"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Sidebars</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"><i class="fa-solid fa-bug"></i></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Topbars</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <!--ul header Components-->
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span
+                    class="text-xs font-semibold uppercase font-nunito hover:text-btnbg text-graylist tracking-widest transition-all"
+                    >components</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-solid fa-building-columns"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Base UI</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-solid fa-border-all"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Miscellaneous</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-solid fa-arrow-up-wide-short"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Widgets</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-solid fa-chart-line"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Charts</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-brands fa-wpforms"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Froms</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-solid fa-table-list"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Tables</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-lemon"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Icons</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"><i class="fa-regular fa-map"></i></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Maps</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+            <!--ul header Components-->
+
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span
+                    class="text-xs font-semibold uppercase font-nunito hover:text-btnbg text-graylist tracking-widest transition-all"
+                    >Menu Items</span
+                  >
+                </div>
+              </a>
+            </li>
+            <li
+              class="flex justify-between items-center hover:text-btnbg text-graylist tracking-wide py-1 transition-all"
+            >
+              <a href="#" class="flex justify-between items-center w-full">
+                <div>
+                  <span class="text-sm"
+                    ><i class="fa-regular fa-id-card"></i
+                  ></span>
+                  <span
+                    class="font-public text-sm hover:text-btnbg text-graylist tracking-wide transition-all pl-3"
+                    >Menu Levels</span
+                  >
+                </div>
+                <span class="text-xs font-bold"
+                  ><i class="fa-solid fa-angle-down"></i
+                ></span>
+              </a>
+            </li>
+          </ul>
+        </aside>
+        <!--Main Area-->
+        <div
+          class="w-full lg:w-4/5 bg-gray-200 p-6 h-screen overflow-y-auto pb-20 dark:bg-[#1b1b1b]"
+        >
+          <!--Dashboard top bar-->
+          <div class="flex justify-between items-center">
+            <h4
+              class="tracking-wide text-headingColor text-xl font-semibold font-public dark:text-darkheading"
+            >
+              Dashboard
+            </h4>
+            <div
+              class="font-nunito tracking-wide text-base space-x-2 flex items-center"
+            >
+              <span class="text-gray-800 font-semibold dark:text-darkheading"
+                >Ubold</span
+              ><i class="fa-solid fa-angle-right text-headingColor"></i
+              ><span class="text-gray-500">Dashboard</span>
+            </div>
+          </div>
+
+          <!--Dashboard list -->
+          <div class="flex gap-4 py-8 flex-wrap">
+            <!--list item-->
+            <div
+              class="flex bg-white rounded-md shadow-sm items-center justify-between w-full md:w-[calc(50%-0.5rem)] p-6 dark:bg-darkbg"
+            >
+              <span
+                class="text-2xl h-16 w-16 rounded-full text-[#6658DD] bg-[#6658DD]/30 inline-flex items-center justify-center"
+                ><i class="fa-regular fa-paper-plane"></i
+              ></span>
+              <div>
+                <h1
+                  class="text-headingColor text-2xl lg:text-3xl font-light text-right tracking-wider font-public mb-2 dark:text-darkheading"
+                >
+                  $124.70K
+                </h1>
+                <p
+                  class="text-sm md:text-base text-graysubtext text-right font-nunito tracking-tight dark:text-darknormaltext"
+                >
+                  Total Sales
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex bg-white rounded-md shadow-sm items-center justify-between w-full md:w-[calc(50%-0.5rem)] p-6 dark:bg-darkbg"
+            >
+              <span
+                class="text-2xl h-16 w-16 rounded-full text-[#1abc9c] bg-[#1abc9c]/30 inline-flex items-center justify-center"
+                ><i class="fa-solid fa-cart-flatbed"></i
+              ></span>
+              <div>
+                <h1
+                  class="text-headingColor text-2xl lg:text-3xl font-light text-right tracking-wider font-public mb-2 dark:text-darkheading"
+                >
+                  2,358
+                </h1>
+                <p
+                  class="text-sm md:text-base text-graysubtext text-right font-nunito tracking-tight dark:text-darknormaltext"
+                >
+                  Orders Placed
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex bg-white rounded-md shadow-sm items-center justify-between w-full md:w-[calc(50%-0.5rem)] p-6 dark:bg-darkbg"
+            >
+              <span
+                class="text-2xl h-16 w-16 rounded-full text-[#43bfe5] bg-[#43bfe5]/30 inline-flex items-center justify-center"
+                ><i class="fa-solid fa-user"></i
+              ></span>
+              <div>
+                <h1
+                  class="text-headingColor text-2xl lg:text-3xl text-right font-light tracking-wider font-public mb-2 dark:text-darkheading"
+                >
+                  839
+                </h1>
+                <p
+                  class="text-sm md:text-base text-graysubtext text-right font-nunito tracking-tight dark:text-darknormaltext"
+                >
+                  Active Customers
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex bg-white rounded-md shadow-sm items-center justify-between w-full md:w-[calc(50%-0.5rem)] p-6 dark:bg-darkbg"
+            >
+              <span
+                class="text-2xl h-16 w-16 rounded-full text-[#f7b84b] bg-[#f7b84b]/30 inline-flex items-center justify-center"
+                ><i class="fa-solid fa-rotate"></i
+              ></span>
+              <div>
+                <h1
+                  class="text-headingColor text-2xl lg:text-3xl font-light text-right tracking-wider font-public mb-2 dark:text-darkheading"
+                >
+                  41
+                </h1>
+                <p
+                  class="text-sm md:text-base text-graysubtext text-right font-nunito tracking-tight dark:text-darknormaltext"
+                >
+                  Refund Request
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!--chart-->
+          <div class="bg-white p-6 dark:bg-darkbg rounded-sm">
+            <!--top chart-->
+            <div class="flex items-baseline">
+              <div class="w-full lg:w-1/2">
+                <div class="chartTitle mb-5">
+                  <h2
+                    class="text-headingColor text-xl tracking-wide font-public font-semibold dark:text-darkheading"
+                  >
+                    Total Sales
+                  </h2>
+                  <p
+                    class="text-graysubtext tracking-tight font-nunito dark:to-darknormaltext"
+                  >
+                    You have 21 pending orders awaiting fulfillment.
+                  </p>
+                </div>
+                <div class="">
+                  <canvas id="pieChart"></canvas>
+                </div>
+              </div>
+              <!--rght side chart coming-->
+              <div></div>
+            </div>
+            <div class="bottomchart w-full my-8">
+              <div class="flex justify-between items-center">
+                <h2
+                  class="text-lg font-semibold tracking-wide text-headingColor dark:text-darkheading font-public"
+                >
+                  Sales Analytics
+                </h2>
+                <a
+                  href="#"
+                  class="underline text-base text-headingColor font-light font-public hover:text-gray-700 transition-all dark:text-darknormaltext dark:hover:text-gray-300"
+                  >View Reports <i class="fa-solid fa-arrow-right pl-1"></i
+                ></a>
+              </div>
+              <div class="my-8">
+                <canvas id="barChart" height="400px"></canvas>
+              </div>
+            </div>
+          </div>
+          <!--Product Inventory-->
+          <div class="bg-white p-6 dark:bg-darkbg rounded-sm my-8">
+            <!--Produc Inventory title and button-->
+            <div
+              class="chartTitle flex flex-col justify-center space-y-3 items-center border-b border-dashed border-gray-300 pb-3 min-[510px]:flex-row min-[510px]:justify-between"
+            >
+              <h2
+                class="text-headingColor text-base tracking-wide font-public font-semibold dark:text-darkheading"
+              >
+                Product Inventory
+              </h2>
+              <div
+                class="flex flex-col justify-center items-center space-y-2 min-[330px]:flex-row min-[330px]:space-x-2 min-[330px]:justify-between min-[330px]:space-y-0"
+              >
+                <button
+                  class="inline-block text-xs font-nunito font-semibold tracking-tight transition-all bg-[#4a81d4]/40 text-[#4a81d4] rounded-md hover:text-white hover:bg-[#4a81d4] dark:text-gray-200 dark:hover:text-white"
+                >
+                  <a href="#" class="px-3 py-2 inline-block"
+                    ><i class="fa-solid fa-plus pr-2"></i>Add Product</a
+                  >
+                </button>
+                <button
+                  class="inline-block text-xs font-nunito font-semibold tracking-tight transition-all bg-btnbg/40 text-btnbg rounded-md hover:text-white dark:text-gray-200 dark:hover:text-white hover:bg-btnbg"
+                >
+                  <a href="#" class="px-3 py-2 inline-block"
+                    ><i class="fa-solid fa-file-export pr-2"></i>Export CSV</a
+                  >
+                </button>
+              </div>
+            </div>
+            <!--Product Inventory Table-->
+            <div class="full overflow-x-auto">
+              <table class="w-full min-w-[900px] border-collapse">
+                <tr
+                  class="flex items-center w-full justify-between hover:bg-gray-100 px-4 rounded-md dark:hover:bg-[#17181e] transition-all border-b border-gray-100 dark:border-gray-700"
+                >
+                  <td class="flex items-center py-3 flex-3">
+                    <img
+                      src="./img/1.png"
+                      class="h-10 w-auto object-cover rounded-md inline-block mr-2"
+                      alt=""
+                    />
+
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Audio</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        Wireless Earbuds
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Stocks</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        180 Units
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Price</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        $59.60
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-2">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Ratings</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        <span class="text-xs space-x-[1px] mr-2">
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          /> </span
+                        >(52)
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Status</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold flex items-center text-headingColor dark:text-darkheading"
+                      >
+                        <span
+                          class="bg-[#1abc9c] w-3 h-3 rounded-full mr-2"
+                        ></span>
+                        Active
+                      </h2>
+                    </div>
+                  </td>
+                  <td
+                    class="flex items-center py-3 text-base p-3 text-headingColor flex-1 justify-end"
+                  >
+                    <a href="#" class="inline-block"
+                      ><i class="fa-solid fa-ellipsis-vertical"></i
+                    ></a>
+                  </td>
+                </tr>
+                <tr
+                  class="flex items-center w-full justify-between hover:bg-gray-100 px-4 rounded-md dark:hover:bg-[#17181e] transition-all border-b border-gray-100 dark:border-gray-700"
+                >
+                  <td class="flex items-center py-3 flex-3">
+                    <img
+                      src="./img/2.png"
+                      class="h-10 w-auto object-cover rounded-md inline-block mr-2"
+                      alt=""
+                    />
+
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Accessories</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        Laptop Stand
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Stocks</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        45 Units
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Price</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        $29.00
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-2">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Ratings</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        <span class="text-xs space-x-[1px] mr-2">
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          /> </span
+                        >(11)
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Status</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold flex items-center text-headingColor dark:text-darkheading"
+                      >
+                        <span
+                          class="bg-[#f7b84b] w-3 h-3 rounded-full mr-2"
+                        ></span>
+                        Low Stock
+                      </h2>
+                    </div>
+                  </td>
+                  <td
+                    class="flex items-center py-3 text-base p-3 text-headingColor flex-1 justify-end"
+                  >
+                    <a href="#" class="inline-block"
+                      ><i class="fa-solid fa-ellipsis-vertical"></i
+                    ></a>
+                  </td>
+                </tr>
+                <tr
+                  class="flex items-center w-full justify-between hover:bg-gray-100 px-4 rounded-md dark:hover:bg-[#17181e] transition-all border-b border-gray-100 dark:border-gray-700"
+                >
+                  <td class="flex items-center py-3 flex-3">
+                    <img
+                      src="./img/3.png"
+                      class="h-10 w-auto object-cover rounded-md inline-block mr-2"
+                      alt=""
+                    />
+
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Gadgets
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        Drone Camera
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Stocks</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        0 Units
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Price</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        $199.00
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-2">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Ratings</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        <span class="text-xs space-x-[1px] mr-2">
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          /> </span
+                        >(08)
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Status</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold flex items-center text-headingColor dark:text-darkheading"
+                      >
+                        <span
+                          class="bg-[#f1556c] w-3 h-3 rounded-full mr-2"
+                        ></span>
+                        Stock Out
+                      </h2>
+                    </div>
+                  </td>
+                  <td
+                    class="flex items-center py-3 text-base p-3 text-headingColor flex-1 justify-end"
+                  >
+                    <a href="#" class="inline-block"
+                      ><i class="fa-solid fa-ellipsis-vertical"></i
+                    ></a>
+                  </td>
+                </tr>
+                <tr
+                  class="flex items-center w-full justify-between hover:bg-gray-100 px-4 rounded-md dark:hover:bg-[#17181e] transition-all border-b border-gray-100 dark:border-gray-700"
+                >
+                  <td class="flex items-center py-3 flex-3">
+                    <img
+                      src="./img/4.png"
+                      class="h-10 w-auto object-cover rounded-md inline-block mr-2"
+                      alt=""
+                    />
+
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Electronics
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        Portable Projector
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Stocks</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        32 Units
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Price</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        $120.00
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-2">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Ratings</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        <span class="text-xs space-x-[1px] mr-2">
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          /> </span
+                        >(16)
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Status</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold flex items-center text-headingColor dark:text-darkheading"
+                      >
+                        <span
+                          class="bg-[#f7b84b] w-3 h-3 rounded-full mr-2"
+                        ></span>
+                        Limited
+                      </h2>
+                    </div>
+                  </td>
+                  <td
+                    class="flex items-center py-3 text-base p-3 text-headingColor flex-1 justify-end"
+                  >
+                    <a href="#" class="inline-block"
+                      ><i class="fa-solid fa-ellipsis-vertical"></i
+                    ></a>
+                  </td>
+                </tr>
+                <tr
+                  class="flex items-center w-full justify-between hover:bg-gray-100 px-4 rounded-md dark:hover:bg-[#17181e] transition-all border-b border-gray-100 dark:border-gray-700"
+                >
+                  <td class="flex items-center py-3 flex-3">
+                    <img
+                      src="./img/5.png"
+                      class="h-10 w-auto object-cover rounded-md inline-block mr-2"
+                      alt=""
+                    />
+
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Mobile</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        Smartphone G12
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Stocks</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        85 Units
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Price</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        $499.60
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-2">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Ratings</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        <span class="text-xs space-x-[1px] mr-2">
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          /> </span
+                        >(112)
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Status</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold flex items-center text-headingColor dark:text-darkheading"
+                      >
+                        <span
+                          class="bg-[#1abc9c] w-3 h-3 rounded-full mr-2"
+                        ></span>
+                        Active
+                      </h2>
+                    </div>
+                  </td>
+                  <td
+                    class="flex items-center py-3 text-base p-3 text-headingColor flex-1 justify-end"
+                  >
+                    <a href="#" class="inline-block"
+                      ><i class="fa-solid fa-ellipsis-vertical"></i
+                    ></a>
+                  </td>
+                </tr>
+                <tr
+                  class="flex items-center w-full justify-between hover:bg-gray-100 px-4 rounded-md dark:hover:bg-[#17181e] transition-all border-b border-gray-100 dark:border-gray-700"
+                >
+                  <td class="flex items-center py-3 flex-3">
+                    <img
+                      src="./img/6.png"
+                      class="h-10 w-auto object-cover rounded-md inline-block mr-2"
+                      alt=""
+                    />
+
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Audio</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        Noise Cancelling Headphones
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Stocks</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        25 Units
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Price</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        $129.99
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-2">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Ratings</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        <span class="text-xs space-x-[1px] mr-2">
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          /> </span
+                        >(78)
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Status</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold flex items-center text-headingColor dark:text-darkheading"
+                      >
+                        <span
+                          class="bg-[#f7b84b] w-3 h-3 rounded-full mr-2"
+                        ></span>
+                        Low Stock
+                      </h2>
+                    </div>
+                  </td>
+                  <td
+                    class="flex items-center py-3 text-base p-3 text-headingColor flex-1 justify-end"
+                  >
+                    <a href="#" class="inline-block"
+                      ><i class="fa-solid fa-ellipsis-vertical"></i
+                    ></a>
+                  </td>
+                </tr>
+                <tr
+                  class="flex items-center w-full justify-between hover:bg-gray-100 px-4 rounded-md dark:hover:bg-[#17181e] transition-all border-b border-gray-100 dark:border-gray-700"
+                >
+                  <td class="flex items-center py-3 flex-3">
+                    <img
+                      src="./img/7.png"
+                      class="h-10 w-auto object-cover rounded-md inline-block mr-2"
+                      alt=""
+                    />
+
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Home Tech
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        Mini Air Purifier
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Stocks</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        0 Units
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Price</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        $49.00
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-2">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Ratings</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        <span class="text-xs space-x-[1px] mr-2">
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          />
+                          <img
+                            src="./img/star-svgrepo-com.svg"
+                            class="h-4 w-4 object-cover inline-block"
+                            alt=""
+                          /> </span
+                        >(34)
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Status</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold flex items-center text-headingColor dark:text-darkheading"
+                      >
+                        <span
+                          class="bg-[#f1556c] w-3 h-3 rounded-full mr-2"
+                        ></span>
+                        Stock Out
+                      </h2>
+                    </div>
+                  </td>
+                  <td
+                    class="flex items-center py-3 text-base p-3 text-headingColor flex-1 justify-end"
+                  >
+                    <a href="#" class="inline-block"
+                      ><i class="fa-solid fa-ellipsis-vertical"></i
+                    ></a>
+                  </td>
+                </tr>
+              </table>
+            </div>
+
+            <!-- Prodcut invetory pages link-->
+            <div
+              class="chartTitle flex flex-col justify-center space-y-3 items-center border-gray-300 py-3 min-[510px]:flex-row min-[510px]:justify-between"
+            >
+              <p
+                class="text-graysubtext text-sm tracking-wide dark:text-darknormaltext font-nunito"
+              >
+                Showing 1 to 7 of 9 products
+              </p>
+              <div class="space-x-2">
+                <button
+                  class="inline-block text-xs font-nunito font-semibold tracking-tight transition-all bg-gray-100 border border-gray-300 text-gray-500 rounded-md hover:bg-gray-200 dark:border-gray-800 dark:text-gray-200 dark:bg-gray-800 dark:hover:bg-gray-900"
+                >
+                  <a href="#" class="px-3 py-2 inline-block"
+                    ><i class="fa-solid fa-chevron-left"></i
+                  ></a>
+                </button>
+                <button
+                  class="inline-block text-xs font-nunito font-semibold tracking-tight transition-all bg-btnbg border border-btnbg text-gray-100 rounded-md"
+                >
+                  <a href="#" class="px-3 py-2 inline-block">1</a>
+                </button>
+                <button
+                  class="inline-block text-xs font-nunito font-semibold tracking-tight transition-all bg-gray-100 border border-gray-300 text-gray-500 rounded-md hover:bg-gray-200 dark:border-gray-800 dark:text-gray-200 dark:bg-gray-800 dark:hover:bg-gray-900"
+                >
+                  <a href="#" class="px-3 py-2 inline-block">2</a>
+                </button>
+                <button
+                  class="inline-block text-xs font-nunito font-semibold tracking-tight transition-all bg-gray-100 border border-gray-300 text-gray-500 rounded-md hover:bg-gray-200 dark:border-gray-800 dark:text-gray-200 dark:bg-gray-800 dark:hover:bg-gray-900"
+                >
+                  <a href="#" class="px-3 py-2 inline-block"
+                    ><i class="fa-solid fa-chevron-right"></i
+                  ></a>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!--Product Order-->
+          <div class="bg-white p-6 dark:bg-darkbg rounded-sm my-8">
+            <!--Produc Inventory title and button-->
+            <div
+              class="chartTitle flex justify-center flex-col items-center border-b border-dashed border-gray-300 pb-3 space-y-2 min-[510px]:flex-row min-[510px]:justify-between"
+            >
+              <h2
+                class="text-headingColor text-base tracking-wide font-public font-semibold dark:text-darkheading"
+              >
+                Recent Orders
+              </h2>
+              <div
+                class="flex flex-col justify-center items-center space-y-2 min-[330px]:flex-row min-[330px]:space-x-2 min-[330px]:justify-between min-[330px]:space-y-0"
+              >
+                <button
+                  class="inline-block text-xs font-nunito font-semibold tracking-tight transition-all bg-[#4a81d4]/40 text-[#4a81d4] rounded-md hover:text-white hover:bg-[#4a81d4] dark:text-gray-200 dark:hover:text-white"
+                >
+                  <a href="#" class="px-3 py-2 inline-block"
+                    ><i class="fa-solid fa-plus pr-2"></i>Add Orders</a
+                  >
+                </button>
+                <button
+                  class="inline-block text-xs font-nunito font-semibold tracking-tight transition-all bg-btnbg/40 text-btnbg rounded-md hover:text-white dark:text-gray-200 dark:hover:text-white hover:bg-btnbg"
+                >
+                  <a href="#" class="px-3 py-2 inline-block"
+                    ><i class="fa-solid fa-file-export pr-2"></i>Export CSV</a
+                  >
+                </button>
+              </div>
+            </div>
+            <!--Product Inventory Table-->
+            <div class="w-full overflow-x-auto">
+              <table class="w-full min-w-[900px] border-collapse">
+                <tr
+                  class="flex items-center w-full justify-between hover:bg-gray-100 px-4 rounded-md dark:hover:bg-[#17181e] transition-all border-b border-gray-100 dark:border-gray-700"
+                >
+                  <td class="flex items-center py-3 flex-2 shrink-0">
+                    <img
+                      src="./img/user-1.jpg"
+                      class="h-10 w-auto object-cover rounded-md inline-block mr-2"
+                      alt=""
+                    />
+
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Alice Cooper
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        #ORD-2001
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-3 shrink-0">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Product</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        Noise Cancelling Headphones
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1 shrink-0">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Date
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        2025-05-01
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1 shrink-0">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Amount
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        $199.99
+                      </h2>
+                    </div>
+                  </td>
+
+                  <td class="flex items-center py-3 flex-1 shrink-0">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Status</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold flex items-center text-headingColor dark:text-darkheading"
+                      >
+                        <span
+                          class="bg-[#1abc9c] w-3 h-3 rounded-full mr-2"
+                        ></span>
+                        Delivered
+                      </h2>
+                    </div>
+                  </td>
+                  <td
+                    class="flex items-center py-3 text-base p-3 text-headingColor flex-1 shrink-0 justify-end"
+                  >
+                    <a href="#" class="inline-block"
+                      ><i class="fa-solid fa-ellipsis-vertical"></i
+                    ></a>
+                  </td>
+                </tr>
+                <tr
+                  class="flex items-center w-full justify-between hover:bg-gray-100 px-4 rounded-md dark:hover:bg-[#17181e] transition-all border-b border-gray-100 dark:border-gray-700"
+                >
+                  <td class="flex items-center py-3 flex-2">
+                    <img
+                      src="./img/user-2.jpg"
+                      class="h-10 w-auto object-cover rounded-md inline-block mr-2"
+                      alt=""
+                      loading="lazy"
+                    />
+
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >David Lee
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        #ORD-2002
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-3">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Product</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        4K Monitor
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Date
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        2025-04-30
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Amount
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        $349.00
+                      </h2>
+                    </div>
+                  </td>
+
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Status</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold flex items-center text-headingColor dark:text-darkheading"
+                      >
+                        <span
+                          class="bg-[#f7b84b] w-3 h-3 rounded-full mr-2"
+                        ></span>
+                        Pending
+                      </h2>
+                    </div>
+                  </td>
+                  <td
+                    class="flex items-center py-3 text-base p-3 text-headingColor flex-1 justify-end"
+                  >
+                    <a href="#" class="inline-block"
+                      ><i class="fa-solid fa-ellipsis-vertical"></i
+                    ></a>
+                  </td>
+                </tr>
+                <tr
+                  class="flex items-center w-full justify-between hover:bg-gray-100 px-4 rounded-md dark:hover:bg-[#17181e] transition-all border-b border-gray-100 dark:border-gray-700"
+                >
+                  <td class="flex items-center py-3 flex-2">
+                    <img
+                      src="./img/user-3.jpg"
+                      class="h-10 w-auto object-cover rounded-md inline-block mr-2"
+                      alt=""
+                    />
+
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Sophia Turner
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        #ORD-2003
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-3">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Product</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        Mechanical Keyboard
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Date
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        2025-04-29
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Amount
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        $89.49
+                      </h2>
+                    </div>
+                  </td>
+
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Status</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold flex items-center text-headingColor dark:text-darkheading"
+                      >
+                        <span
+                          class="bg-[#1abc9c] w-3 h-3 rounded-full mr-2"
+                        ></span>
+                        Completed
+                      </h2>
+                    </div>
+                  </td>
+                  <td
+                    class="flex items-center py-3 text-base p-3 text-headingColor flex-1 justify-end"
+                  >
+                    <a href="#" class="inline-block"
+                      ><i class="fa-solid fa-ellipsis-vertical"></i
+                    ></a>
+                  </td>
+                </tr>
+                <tr
+                  class="flex items-center w-full justify-between hover:bg-gray-100 px-4 rounded-md dark:hover:bg-[#17181e] transition-all border-b border-gray-100 dark:border-gray-700"
+                >
+                  <td class="flex items-center py-3 flex-2">
+                    <img
+                      src="./img/user-4.jpg"
+                      class="h-10 w-auto object-cover rounded-md inline-block mr-2"
+                      alt=""
+                    />
+
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >James Wilson
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        #ORD-2004
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-3">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Product</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        Drone Camera
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Date
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        2025-04-28
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Amount
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        $450.99
+                      </h2>
+                    </div>
+                  </td>
+
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Status</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold flex items-center text-headingColor dark:text-darkheading"
+                      >
+                        <span
+                          class="bg-[#f1556c] w-3 h-3 rounded-full mr-2"
+                        ></span>
+                        Cancelled
+                      </h2>
+                    </div>
+                  </td>
+                  <td
+                    class="flex items-center py-3 text-base p-3 text-headingColor flex-1 justify-end"
+                  >
+                    <a href="#" class="inline-block"
+                      ><i class="fa-solid fa-ellipsis-vertical"></i
+                    ></a>
+                  </td>
+                </tr>
+                <tr
+                  class="flex items-center w-full justify-between hover:bg-gray-100 px-4 rounded-md dark:hover:bg-[#17181e] transition-all border-b border-gray-100 dark:border-gray-700"
+                >
+                  <td class="flex items-center py-3 flex-2">
+                    <img
+                      src="./img/user-5.jpg"
+                      class="h-10 w-auto object-cover rounded-md inline-block mr-2"
+                      alt=""
+                    />
+
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Ava Carter
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        #ORD-2005
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-3">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Product</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        Wireless Earbuds
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Date
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        2025-04-27
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Amount
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        $129.99
+                      </h2>
+                    </div>
+                  </td>
+
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Status</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold flex items-center text-headingColor dark:text-darkheading"
+                      >
+                        <span
+                          class="bg-[#1abc9c] w-3 h-3 rounded-full mr-2"
+                        ></span>
+                        Completed
+                      </h2>
+                    </div>
+                  </td>
+                  <td
+                    class="flex items-center py-3 text-base p-3 text-headingColor flex-1 justify-end"
+                  >
+                    <a href="#" class="inline-block"
+                      ><i class="fa-solid fa-ellipsis-vertical"></i
+                    ></a>
+                  </td>
+                </tr>
+                <tr
+                  class="flex items-center w-full justify-between hover:bg-gray-100 px-4 rounded-md dark:hover:bg-[#17181e] transition-all border-b border-gray-100 dark:border-gray-700"
+                >
+                  <td class="flex items-center py-3 flex-2">
+                    <img
+                      src="./img/user-6.jpg"
+                      class="h-10 w-auto object-cover rounded-md inline-block mr-2"
+                      alt=""
+                    />
+
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Ethan Brooks
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        #ORD-2011
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-3">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Product</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        VR Headset
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Date
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        2025-05-02
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Amount
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        $299.00
+                      </h2>
+                    </div>
+                  </td>
+
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Status</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold flex items-center text-headingColor dark:text-darkheading"
+                      >
+                        <span
+                          class="bg-[#1abc9c] w-3 h-3 rounded-full mr-2"
+                        ></span>
+                        Completed
+                      </h2>
+                    </div>
+                  </td>
+                  <td
+                    class="flex items-center py-3 text-base p-3 text-headingColor flex-1 justify-end"
+                  >
+                    <a href="#" class="inline-block"
+                      ><i class="fa-solid fa-ellipsis-vertical"></i
+                    ></a>
+                  </td>
+                </tr>
+                <tr
+                  class="flex items-center w-full justify-between hover:bg-gray-100 px-4 rounded-md dark:hover:bg-[#17181e] transition-all border-b border-gray-100 dark:border-gray-700"
+                >
+                  <td class="flex items-center py-3 flex-2">
+                    <img
+                      src="./img/user-7.jpg"
+                      class="h-10 w-auto object-cover rounded-md inline-block mr-2"
+                      alt=""
+                    />
+
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Mia Clarke
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        #ORD-2012
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-3">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Product</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        Portable Charger
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Date
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        2025-05-01
+                      </h2>
+                    </div>
+                  </td>
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Amount
+                      </span>
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold text-headingColor dark:text-darkheading"
+                      >
+                        $59.99
+                      </h2>
+                    </div>
+                  </td>
+
+                  <td class="flex items-center py-3 flex-1">
+                    <div>
+                      <span
+                        class="font-nunito text-xs tracking-wide text-graysubtext"
+                        >Status</span
+                      >
+                      <h2
+                        class="font-public text-sm tracking-wide font-semibold flex items-center text-headingColor dark:text-darkheading"
+                      >
+                        <span
+                          class="bg-[#1abc9c] w-3 h-3 rounded-full mr-2"
+                        ></span>
+                        Completed
+                      </h2>
+                    </div>
+                  </td>
+                  <td
+                    class="flex items-center py-3 text-base p-3 text-headingColor flex-1 justify-end"
+                  >
+                    <a href="#" class="inline-block"
+                      ><i class="fa-solid fa-ellipsis-vertical"></i
+                    ></a>
+                  </td>
+                </tr>
+              </table>
+            </div>
+
+            <!-- Prodcut invetory pages link-->
+            <div
+              class="chartTitle flex space-y-3 flex-col justify-center items-center border-gray-300 py-3 min-[510px]:flex-row min-[510px]:justify-between"
+            >
+              <p
+                class="text-graysubtext text-sm tracking-wide dark:text-darknormaltext font-nunito"
+              >
+                Showing 1 to 7 of 10 orders
+              </p>
+              <div class="space-x-2">
+                <button
+                  class="inline-block text-xs font-nunito font-semibold tracking-tight transition-all bg-gray-100 border border-gray-300 text-gray-500 rounded-md hover:bg-gray-200 dark:border-gray-800 dark:text-gray-200 dark:bg-gray-800 dark:hover:bg-gray-900"
+                >
+                  <a href="#" class="px-3 py-2 inline-block"
+                    ><i class="fa-solid fa-chevron-left"></i
+                  ></a>
+                </button>
+                <button
+                  class="inline-block text-xs font-nunito font-semibold tracking-tight transition-all bg-btnbg border border-btnbg text-gray-100 rounded-md"
+                >
+                  <a href="#" class="px-3 py-2 inline-block">1</a>
+                </button>
+                <button
+                  class="inline-block text-xs font-nunito font-semibold tracking-tight transition-all bg-gray-100 border border-gray-300 text-gray-500 rounded-md hover:bg-gray-200 dark:border-gray-800 dark:text-gray-200 dark:bg-gray-800 dark:hover:bg-gray-900"
+                >
+                  <a href="#" class="px-3 py-2 inline-block">2</a>
+                </button>
+                <button
+                  class="inline-block text-xs font-nunito font-semibold tracking-tight transition-all bg-gray-100 border border-gray-300 text-gray-500 rounded-md hover:bg-gray-200 dark:border-gray-800 dark:text-gray-200 dark:bg-gray-800 dark:hover:bg-gray-900"
+                >
+                  <a href="#" class="px-3 py-2 inline-block"
+                    ><i class="fa-solid fa-chevron-right"></i
+                  ></a>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="index.js"></script>
+  </body>
+</html>

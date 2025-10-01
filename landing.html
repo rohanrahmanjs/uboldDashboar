@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ubold Landing</title>
+  <link rel="stylesheet" href="./src/output.css" />
+  <link rel="shortcut icon" href="./img/logo-sm.png" type="image/x-icon" />
+  <script src="https://kit.fontawesome.com/9712de7a57.js" crossorigin="anonymous"></script>
+</head>
+
+<body class="">
+  <header class="bg-topbarBg py-3">
+    <div class="container flex justify-between items-center relative">
+      <div class="logo flex justify-items-start space-x-3">
+        <img src="./img/logo-sm.png" loading="lazy" class="w-8 h-auto object-cover" alt="" />
+        <h2 class="text-white text-lg font-extrabold tracking-wide">
+          RohaNoor
+        </h2>
+      </div>
+      <nav id="mobileMenu"
+        class="absolute -left-[100%] top-[100%] min-w-[200px] bg-topbarBg md:block transition-all md:w-fit md:static">
+        <ul class="flex flex-col items-center md:flex-row">
+          <li>
+            <a href="#"
+              class="uppercase text-sm text-darkheading tracking-tight font-semibold p-3 p inline-block hover:text-white transition-all">Home</a>
+          </li>
+          <li>
+            <a href="#"
+              class="uppercase text-sm text-darkheading tracking-tight font-semibold p-3 inline-block hover:text-white transition-all">Services</a>
+          </li>
+          <li>
+            <a href="#"
+              class="uppercase text-sm text-darkheading tracking-tight font-semibold p-3 inline-block hover:text-white transition-all">Features</a>
+          </li>
+          <li>
+            <a href="#"
+              class="uppercase text-sm text-darkheading tracking-tight font-semibold p-3 inline-block hover:text-white transition-all">Plans</a>
+          </li>
+          <li>
+            <a href="#"
+              class="uppercase text-sm text-darkheading tracking-tight font-semibold p-3 inline-block hover:text-white transition-all">Reviews</a>
+          </li>
+          <li>
+            <a href="#"
+              class="uppercase text-sm text-darkheading tracking-tight font-semibold p-3 inline-block hover:text-white transition-all">Contacts</a>
+          </li>
+        </ul>
+      </nav>
+      <!--Topbar Right button-->
+      <div class="hidden md:flex items-center space-x-4 md:space-x-7">
+        <span id="darkEnable"
+          class="text-xl cursor-pointer text-darkheading hover:text-white transition-all inline-block darkEnable"><i
+            class="fa-regular fa-moon"></i></span>
+        <button
+          class="bg-white tracking-wide px-3 text-headingColor rounded-md py-1 hover:text-btnbg transition-all inline-block">
+          <a href="#" class="inline-block">Try For Free</a>
+        </button>
+      </div>
+      <!--Menu bar-->
+      <div class="text-xl text-darkheading hover:text-white transition-all cursor-pointer md:hidden space-x-4">
+        <span id="darkEnable"
+          class="text-xl cursor-pointer text-darkheading hover:text-white transition-all inline-block darkEnable"><i
+            class="fa-regular fa-moon"></i></span>
+        <i id="mobileMenuBtn" class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!--Section One / Hero secction-->
+  <section class="bg-lightrgb/50 pt-24 dark:bg-darkbg/90">
+    <div class="container">
+      <div class="herocontent space-y-8 sm:w-4/5 lg:4/5 mx-auto">
+        <h1
+          class="text-3xl md:text-4xl tracking-widest text-center font-bold leading-12 text-gray-700 dark:text-gray-200">
+          Modern, Powerful & Flexible
+          <span class="text-btnbg">Admin & Dashboard</span> Template –
+          <span class="text-darkheading">Built for Serious Web Applications</span>
+        </h1>
+        <p class="text-lg lg:w-4/5 mx-auto text-center tracking-tight text-gray-500 dark:text-gray-300 leading-7">
+          Build fast, modern, and scalable web apps with our best-selling
+          Admin Dashboard Template. Engineered for performance, flexibility,
+          and easy customization — ideal for startups, agencies, and
+          enterprise teams.
+        </p>
+        <div class="btn flex justify-center">
+          <button
+            class="bg-btnbg/90 tracking-wide px-3 font-bold text-white rounded-md py-2 hover:bg-btnbg transition-all inline-block">
+            <a href="#" class="inline-block">
+              <i class="fa-solid fa-cart-shopping mr-2"></i>Buy Ubold Now!</a>
+          </button>
+        </div>
+        <div class="w-full pt-8">
+          <img src="./img/landinImg/dashboard.png" class="max-w-full object-cover rounded-tl-xl rounded-tr-xl" alt="" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--section two / list item-->
+  <section class="py-24 dark:bg-darkbg">
+    <div class="container">
+      <!--CENTER HEADING -->
+      <div class="text-center space-y-6">
+        <span class="text-sm text-center inline-block tracking-wide text-gray-500 dark:text-gray-300">💼 Tailored
+          Solutions for Every Need</span>
+        <h1 class="text-gray-700 tracking-wide text-2xl font-bold dark:text-gray-200">
+          Explore Our Professional
+          <span class="text-btnbg">Services</span> and Expertise
+        </h1>
+      </div>
+
+      <div class="listMenu grid gap-x-10 gap-y-16 grid-cols-1 min-[768px]:grid-cols-2 lg:grid-cols-3 mt-16">
+        <div class="item flex flex-col justify-center space-y-4 items-center">
+          <span
+            class="w-12 h-12 rounded-full bg-[#4a81d4]/20 text-[#4a81d4] text-2xl inline-flex items-center justify-center"><i
+              class="fa-regular fa-lightbulb"></i></span>
+          <h2 class="text-headingColor text-lg lg:text-xl tracking-wide font-semibold dark:text-darkheading mt-4">
+            Strategic Consulting
+          </h2>
+          <p class="text-sm text-graysubtext tracking-wide leading-6 text-center dark:text-darknormaltext">
+            We help businesses define clear digital goals and create custom
+            strategies that align with long-term success. From planning to
+            execution.
+          </p>
+          <button class="mt-3">
+            <a href="#"
+              class="text-[#4a81d4]/80 hover:text-[#4a81d4] transition-all space-x-3 inline-flex justify-center items-center">Know
+              More<i class="fa-solid fa-arrow-right-long ml-2"></i></a>
+          </button>
+        </div>
+        <div class="item flex flex-col justify-center space-y-4 items-center">
+          <span
+            class="w-12 h-12 rounded-full bg-[#4a81d4]/20 text-[#4a81d4] text-2xl inline-flex items-center justify-center"><i
+              class="fa-solid fa-motorcycle"></i></span>
+          <h2 class="text-headingColor text-lg lg:text-xl tracking-wide font-semibold dark:text-darkheading mt-4">
+            Social Media Management
+          </h2>
+          <p class="text-sm text-graysubtext tracking-wide leading-6 text-center dark:text-darknormaltext">
+            Elevate your brand's presence with targeted content, community
+            engagement, and performance analytics across platforms like
+            Instagram, Facebook, etc.
+          </p>
+          <button class="mt-3">
+            <a href="#"
+              class="text-[#4a81d4]/80 hover:text-[#4a81d4] transition-all space-x-3 inline-flex justify-center items-center">Know
+              More<i class="fa-solid fa-arrow-right-long ml-2"></i></a>
+          </button>
+        </div>
+        <div class="item flex flex-col justify-center space-y-4 items-center">
+          <span
+            class="w-12 h-12 rounded-full bg-[#4a81d4]/20 text-[#4a81d4] text-2xl inline-flex items-center justify-center"><i
+              class="fa-solid fa-arrow-up-right-dots"></i></span>
+          <h2 class="text-headingColor text-lg lg:text-xl tracking-wide font-semibold dark:text-darkheading mt-4">
+            SEO & Traffic Growth
+          </h2>
+          <p class="text-sm text-graysubtext tracking-wide leading-6 text-center dark:text-darknormaltext">
+            Boost your search visibility and drive organic traffic with our
+            comprehensive SEO services — including keyword strategy, technical
+            audits, etc.
+          </p>
+          <button class="mt-3">
+            <a href="#"
+              class="text-[#4a81d4]/80 hover:text-[#4a81d4] transition-all space-x-3 inline-flex justify-center items-center">Know
+              More<i class="fa-solid fa-arrow-right-long ml-2"></i></a>
+          </button>
+        </div>
+        <div class="item flex flex-col justify-center space-y-4 items-center">
+          <span
+            class="w-12 h-12 rounded-full bg-[#4a81d4]/20 text-[#4a81d4] text-2xl inline-flex items-center justify-center"><i
+              class="fa-regular fa-heart"></i></span>
+          <h2 class="text-headingColor text-lg lg:text-xl tracking-wide font-semibold dark:text-darkheading mt-4">
+            Custom Web Development
+          </h2>
+          <p class="text-sm text-graysubtext tracking-wide leading-6 text-center dark:text-darknormaltext">
+            We build modern, scalable websites and applications tailored to
+            your business needs — optimized for speed, mobile responsiveness.
+          </p>
+          <button class="mt-3">
+            <a href="#"
+              class="text-[#4a81d4]/80 hover:text-[#4a81d4] transition-all space-x-3 inline-flex justify-center items-center">Know
+              More<i class="fa-solid fa-arrow-right-long ml-2"></i></a>
+          </button>
+        </div>
+        <div class="item flex flex-col justify-center space-y-4 items-center">
+          <span
+            class="w-12 h-12 rounded-full bg-[#4a81d4]/20 text-[#4a81d4] text-2xl inline-flex items-center justify-center"><i
+              class="fa-regular fa-pen-to-square"></i></span>
+          <h2 class="text-headingColor text-lg lg:text-xl tracking-wide font-semibold dark:text-darkheading mt-4">
+            Brand Identity & Design
+          </h2>
+          <p class="text-sm text-graysubtext tracking-wide leading-6 text-center dark:text-darknormaltext">
+            From logos to full brand systems, we create memorable visual
+            identities that express your values and connect with your target
+            audience.
+          </p>
+          <button class="mt-3">
+            <a href="#"
+              class="text-[#4a81d4]/80 hover:text-[#4a81d4] transition-all space-x-3 inline-flex justify-center items-center">Know
+              More<i class="fa-solid fa-arrow-right-long ml-2"></i></a>
+          </button>
+        </div>
+        <div class="item flex flex-col justify-center space-y-4 items-center">
+          <span
+            class="w-12 h-12 rounded-full bg-[#4a81d4]/20 text-[#4a81d4] text-2xl inline-flex items-center justify-center"><i
+              class="fa-brands fa-codepen"></i></span>
+          <h2 class="text-headingColor text-lg lg:text-xl tracking-wide font-semibold dark:text-darkheading mt-4">
+            Analytics & Insights
+          </h2>
+          <p class="text-sm text-graysubtext tracking-wide leading-6 text-center dark:text-darknormaltext">
+            Turn data into decisions with real-time dashboards, performance
+            reports, and analytics solutions that help you measure success.
+          </p>
+          <button class="mt-3">
+            <a href="#"
+              class="text-[#4a81d4]/80 hover:text-[#4a81d4] transition-all space-x-3 inline-flex justify-center items-center">Know
+              More<i class="fa-solid fa-arrow-right-long ml-2"></i></a>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--section three / discover the core features-->
+  <section class="py-24 bg-lightrgb/50 dark:bg-darkbg">
+    <div class="container">
+      <!--CENTER HEADING -->
+      <div class="text-center space-y-6">
+        <span class="text-sm text-center inline-block tracking-wide text-gray-500 dark:text-gray-300">🚀 Designed for
+          Performance & Scalability</span>
+        <h1 class="text-gray-700 tracking-wide text-2xl font-bold dark:text-gray-200">
+          Discover the Core
+          <span class="text-btnbg">Features</span> of UBold
+        </h1>
+      </div>
+
+      <div class="flex items-center md:items-center flex-col space-y-5 md:flex-row justify-between mt-14">
+        <div class="lg:w-1/2">
+          <img src="./img/landinImg/paper-plane.svg" class="max-w-full h-auto object-cover" alt="" />
+        </div>
+        <div class="p-4 lg:w-1/2 space-y-5">
+          <h1 class="tracking-wide text-lg text-headingColor dark:text-darkheading font-semibold">
+            Powering Smart Admin Experiences with UBold
+          </h1>
+          <p class="text-headingColor/80 tracking-wide font-semibold dark:text-darkheading leadin-5">
+            UBold is a feature-rich, high-performance admin dashboard template
+            built for modern web applications and enterprise-grade interfaces.
+          </p>
+          <p class="text-graysubtext tracking-wide text-sm dark:text-darknormaltext leading-5">
+            UBold is a feature-rich, high-performance admin dashboard template
+            built for modern web applications and enterprise-grade interfaces.
+          </p>
+          <div class="btn flex justify-center md:justify-start">
+            <button
+              class="bg-btnbg/90 tracking-wide px-3 font-semibold text-white rounded-md py-2 hover:bg-btnbg transition-all inline-block">
+              <a href="#" class="inline-block">
+                </i>Launce
+                Dashboard!</a>
+            </button>
+          </div>
+          <div class="grid gap-x-5 gap-y-6 grid-cols-1 mt-8 md:grid-cols-2 @md:@lg:hidden">
+            <div class="items shadow p-5 rounded-md dark:bg-btnbg/10">
+              <h1 class="text-2xl text-headingColor dark:text-darkheading tracking-wide">98.60<span
+                  class="text-btnbg font-bold">%</span></h1>
+              <p class="text-xm tracking-wide text-graysubtext font-light dark:text-darknormaltext">Customer
+                satisfaction</p>
+            </div>
+            <div class="items shadow p-5 rounded-md dark:bg-btnbg/10">
+              <h1 class="text-2xl text-headingColor dark:text-darkheading tracking-wide">10.20
+                <span class="text-btnbg font-bold">x</span>
+              </h1>
+              <p class="text-xm tracking-wide text-graysubtext font-light dark:text-darknormaltext">Productivity boost
+              </p>
+            </div>
+            <div class="items shadow p-5 rounded-md dark:bg-btnbg/10">
+              <h1 class="text-2xl text-headingColor dark:text-darkheading tracking-wide">C,500<span
+                  class="text-btnbg font-bold">+</span></h1>
+              <p class="text-xm tracking-wide text-graysubtext font-light dark:text-darknormaltext">
+                Businesses using UBold</p>
+            </div>
+            <div class="items shadow p-5 rounded-md dark:bg-btnbg/10">
+              <h1 class="text-2xl text-headingColor dark:text-darkheading tracking-wide">599<span
+                  class="text-btnbg font-bold">@</span></h1>
+              <p class="text-xm tracking-wide text-graysubtext font-light dark:text-darknormaltext">Client satisfaction
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="flex items-center md:items-center flex-col space-y-5 md:flex-row justify-between mt-14">
+        <div class="lg:w-1/2 order-2">
+          <img src="./img/landinImg/success.svg" class="max-w-full h-auto object-cover" alt="" />
+        </div>
+        <div class="p-4 lg:w-1/2 space-y-5 order-1">
+          <h1 class="tracking-wide text-lg text-headingColor dark:text-darkheading font-semibold">
+            Control Everything from One Unified Dashboard
+          </h1>
+          <p class="text-headingColor/80 tracking-wide font-semibold dark:text-darkheading leadin-5">
+            UBold empowers admins with a smart, responsive interface to manage users, analytics, content, and workflows
+            effortlessly.
+          </p>
+          <p class="text-graysubtext tracking-wide text-sm dark:text-darknormaltext leading-5">
+            Track performance, automate tasks, and make data-driven decisions — all from a secure and scalable admin
+            panel.
+          </p>
+          <div class="btn flex justify-center md:justify-start">
+            <button
+              class="bg-btnbg/90 tracking-wide px-3 font-semibold text-white rounded-md py-2 hover:bg-btnbg transition-all inline-block">
+              <a href="#" class="inline-block">
+                </i>Explore Ubold Admin</a>
+            </button>
+          </div>
+          <div class="grid gap-x-5 gap-y-6 grid-cols-1 mt-8 md:grid-cols-2 @md:@lg:hidden">
+            <div class="items shadow p-5 rounded-md dark:bg-btnbg/10">
+              <h1 class="text-2xl text-headingColor dark:text-darkheading tracking-wide">98.60<span
+                  class="text-btnbg font-bold">%</span></h1>
+              <p class="text-xm tracking-wide text-graysubtext font-light dark:text-darknormaltext">Customer
+                satisfaction</p>
+            </div>
+            <div class="items shadow p-5 rounded-md dark:bg-btnbg/10">
+              <h1 class="text-2xl text-headingColor dark:text-darkheading tracking-wide">10.20
+                <span class="text-btnbg font-bold">x</span>
+              </h1>
+              <p class="text-xm tracking-wide text-graysubtext font-light dark:text-darknormaltext">Productivity boost
+              </p>
+            </div>
+            <div class="items shadow p-5 rounded-md dark:bg-btnbg/10">
+              <h1 class="text-2xl text-headingColor dark:text-darkheading tracking-wide">C,500<span
+                  class="text-btnbg font-bold">+</span></h1>
+              <p class="text-xm tracking-wide text-graysubtext font-light dark:text-darknormaltext">
+                Businesses using UBold</p>
+            </div>
+            <div class="items shadow p-5 rounded-md dark:bg-btnbg/10">
+              <h1 class="text-2xl text-headingColor dark:text-darkheading tracking-wide">599<span
+                  class="text-btnbg font-bold">@</span></h1>
+              <p class="text-xm tracking-wide text-graysubtext font-light dark:text-darknormaltext">Client satisfaction
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+  <!--section Four / discover the core features-->
+  <section class=" py-24 dark:bg-darkbg">
+    <div class="container">
+      <div class="text-center space-y-6">
+        <span class="text-sm text-center inline-block tracking-wide text-gray-500 dark:text-gray-300">💰 Simple &
+          Transparent Plans</span>
+        <h1 class="text-gray-700 tracking-wide text-2xl font-bold dark:text-gray-200">
+          Choose the
+          <span class="text-btnbg">Pricing</span> Plan That Fits Your Needs
+        </h1>
+      </div>
+
+      <!--Pricing List-->
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8  gap-y-10 items-center content-center align-middle mt-16">
+        <!--price Single Item-->
+        <div
+          class=" text-center p-7 bg-lightrgb border dark:bg-[#202123] border-dashed border-btnbg dark:border-btnbg/50 rounded-md flex flex-col space-y-4">
+          <h1 class="text-2xl text-headingColor tracking-wide font-semibold dark:text-darkheading">Starter Plan</h1>
+          <p class="text-sm text-graysubtext dark:text-darknormaltext tracking-tight">Best for freelancers and personal
+            use</p>
+          <h1 class="text-4xl text-headingColor tracking-wide font-semibold dark:text-darkheading mt-4">$9</h1>
+          <p
+            class="text-sm text-graysubtext dark:text-darknormaltext tracking-tight flex flex-col justify-center items-center mb-4">
+            <span>Billed monthly</span> <span>1 project included</span>
+          </p>
+          <ul class="text-left mt-3 space-y-2">
+            <li class="text-teal-500"><i class="fa-solid fa-check"></i> <span
+                class="text-headingColor dark:text-gray-300  text-sm ml-3">1 active project</span></li>
+            <li class="text-teal-500"><i class="fa-solid fa-check"></i> <span
+                class="text-headingColor dark:text-gray-300  text-sm ml-3">Access tp all components</span></li>
+            <li class="text-teal-500"><i class="fa-solid fa-check"></i> <span
+                class="text-headingColor dark:text-gray-300  text-sm ml-3">Email support</span></li>
+            <li class="text-red-500"><i class="fa-solid fa-xmark"></i> <span
+                class="text-headingColor dark:text-gray-300  text-sm ml-3">No team collaboration</span></li>
+            <li class="text-red-500"><i class="fa-solid fa-xmark"></i> <span
+                class="text-headingColor dark:text-gray-300  text-sm ml-3"> No SaaS rights</span></li>
+          </ul>
+          <div class="mt-4">
+            <button
+              class="border border-btnbg bg-white text-btnbg tracking-wide hover:text-white hover:bg-btnbg transition-all rounded-full px-8 py-3 cursor-pointer inline-block"><a
+                class="inline-block" href="#">Choose Starter</a></button>
+          </div>
+        </div>
+        <div
+          class=" text-center p-7 bg-btnbg border dark:bg-[#202123] border-dashed border-btnbg dark:border-btnbg/50 rounded-md flex flex-col space-y-4">
+          <h1 class="text-2xl text-gray-100 tracking-wide font-semibold dark:text-darkheading">Professional</h1>
+          <p class="text-sm text-gray-200 dark:text-darknormaltext tracking-tight">Ideal for small teams and startups
+          </p>
+          <h1 class="text-4xl text-gray-100 tracking-wide font-semibold dark:text-darkheading mt-4">$29</h1>
+          <p
+            class="text-sm text-gray-200 dark:text-darknormaltext tracking-tight flex flex-col justify-center items-center mb-4">
+            <span>Billed monthly</span> <span>up to 5 projects</span>
+          </p>
+          <ul class="text-left mt-3 space-y-2">
+            <li class="text-teal-500 "><i class="fa-solid fa-check"></i> <span
+                class="text-gray-200 dark:text-gray-300 text-sm ml-3">5 active project</span></li>
+            <li class="text-teal-500 "><i class="fa-solid fa-check"></i> <span
+                class="text-gray-200 dark:text-gray-300 text-sm ml-3"> Component + plugin access</span></li>
+            <li class="text-teal-500 "><i class="fa-solid fa-check"></i> <span
+                class="text-gray-200 dark:text-gray-300 text-sm ml-3">Team collaboration</span></li>
+            <li class="text-teal-500 "><i class="fa-solid fa-check"></i><span
+                class="text-gray-200 dark:text-gray-300 text-sm ml-3">Priority email support</span></li>
+            <li class="text-red-500 "><i class="fa-solid fa-xmark"></i> <span
+                class="text-gray-200 dark:text-gray-300 text-sm ml-3"> No resale rights</span></li>
+          </ul>
+          <div class="mt-4">
+            <button
+              class="border border-btnbg bg-white text-btnbg tracking-wide hover:text-white hover:bg-btnbg transition-all rounded-full px-8 py-3 cursor-pointer inline-block"><a
+                class="inline-block" href="#">Choose Starter</a></button>
+          </div>
+        </div>
+        <div
+          class=" text-center p-7 bg-lightrgb border dark:bg-[#202123] border-dashed border-btnbg dark:border-btnbg/50 rounded-md flex flex-col space-y-4">
+          <h1 class="text-2xl text-headingColor tracking-wide font-semibold dark:text-darkheading">Business
+          </h1>
+          <p class="text-sm text-graysubtext dark:text-darknormaltext tracking-tight">For agencies and large teams</p>
+          <h1 class="text-4xl text-headingColor tracking-wide font-semibold dark:text-darkheading mt-4">$79</h1>
+          <p
+            class="text-sm text-graysubtext dark:text-darknormaltext tracking-tight flex flex-col justify-center items-center mb-4">
+            <span>Billed monthly</span> <span>1 Unlimited project</span>
+          </p>
+          <ul class="text-left mt-3 space-y-2">
+            <li class="text-teal-500"><i class="fa-solid fa-check"></i> <span
+                class="text-headingColor dark:text-gray-300 text-sm ml-3">Unlimited projects</span></li>
+            <li class="text-teal-500"><i class="fa-solid fa-check"></i> <span
+                class="text-headingColor dark:text-gray-300 text-sm ml-3"> SaaS & client projects allowed</span></li>
+            <li class="text-teal-500"><i class="fa-solid fa-check"></i> <span
+                class="text-headingColor dark:text-gray-300 text-sm ml-3">All premium components</span></li>
+            <li class="text-teal-500"><i class="fa-solid fa-check"></i> <span
+                class="text-headingColor dark:text-gray-300 text-sm ml-3">Priority support</span></li>
+            <li class="text-teal-500"><i class="fa-solid fa-check"></i> <span
+                class="text-headingColor dark:text-gray-300 text-sm ml-3"> Team management tools</span></li>
+          </ul>
+          <div class="mt-4">
+            <button
+              class="border border-btnbg bg-gray-800 text-white tracking-wide hover:text-white hover:bg-btnbg transition-all rounded-full px-8 py-3 cursor-pointer inline-block"><a
+                class="inline-block" href="#">Choose Business</a></button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!--BG image and container section-->
+  <section
+    class="bg-[url(../img/landinImg/landing-cta.jpg)] bg-gray-900  bg-blend-overlay bg-cover  h-96 md:h-80 w-full bg-bottom-right  py-10">
+    <div class="container flex flex-col space-y-6 justify-center items-center w-full h-full">
+      <h1 class="text-white text-2xl text-center tracking-wide font-semibold dark:text-gray-200">Power Your Project with
+        Our Premium Admin Dashboard</h1>
+      <p class="text-lg tracking-wide text-gray-200 w-2/3 text-center dark:text-gray-400">Launch faster with a sleek,
+        responsive, and developer-focused admin panel.
+        Get started today — free 14-day trial, no credit card required.</p>
+      <div class="btn flex justify-center mt-6">
+        <button
+          class="bg-white tracking-wide px-7 font-bold text-gray-800  py-3 rounded-full hover:bg-btnbg hover:text-white transition-all inline-block">
+          <a href="#" class="inline-block">
+            Get Satrted Now!</a>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!--section six / review the core features-->
+  <section class="py-24  dark:bg-darkbg">
+    <div class="container">
+      <!--CENTER HEADING -->
+      <div class="text-center space-y-6">
+        <span class="text-sm text-center inline-block tracking-wide text-gray-500 dark:text-gray-300">💬 Honest &
+          Verified Feedback</span>
+        <h1 class="text-gray-700 tracking-wide text-2xl font-bold dark:text-gray-200">
+          Read Our
+          <span class="text-btnbg">Admin Reviews </span> and Ratings
+        </h1>
+      </div>
+
+      <!--Review-->
+      <div class="grid grid-cols-1 gap-9 md:grid-cols-3 mt-16 text-center">
+        <div
+          class="flex flex-col items-center justify-center space-y-6 border border-btnbg border-dashed rounded-xl p-10">
+          <div class="">
+            <img src="./img/user-1.jpg" class="w-16 h-16 rounded-full object-cover" alt="">
+          </div>
+          <div class="flex space-x-1">
+            <img src="./img/star-svgrepo-com.svg" class="w-5 object-cover" alt="">
+            <img src="./img/star-svgrepo-com.svg" class="w-5 object-cover" alt="">
+            <img src="./img/star-svgrepo-com.svg" class="w-5 object-cover" alt="">
+            <img src="./img/star-svgrepo-com.svg" class="w-5 object-cover" alt="">
+            <img src="./img/star-svgrepo-com.svg" class="w-5 object-cover" alt="">
+          </div>
+          <h4 class="text-lg text-headingColor tracking-wide dark:text-darkheading font-semibold">Fantastic experience!
+          </h4>
+          <p class="text-graysubtext italic text-sm leading-6 text-center">"The admin dashboard is intuitive, fast, and
+            packed with useful features. Highly recommend it!"</p>
+        </div>
+        <div
+          class="flex flex-col items-center justify-center space-y-6 border border-btnbg border-dashed rounded-xl p-10">
+          <div class="">
+            <img src="./img/user-2.jpg" class="w-16 h-16 rounded-full object-cover" alt="">
+          </div>
+          <div class="flex space-x-1">
+            <img src="./img/star-svgrepo-com.svg" class="w-5 object-cover" alt="">
+            <img src="./img/star-svgrepo-com.svg" class="w-5 object-cover" alt="">
+            <img src="./img/star-svgrepo-com.svg" class="w-5 object-cover" alt="">
+            <img src="./img/star-svgrepo-com.svg" class="w-5 object-cover" alt="">
+            <img src="./img/star-svgrepo-com.svg" class="w-5 object-cover" alt="">
+          </div>
+          <h4 class="text-lg text-headingColor tracking-wide dark:text-darkheading font-semibold">Excellent quality &
+            support</h4>
+          <p class="text-graysubtext italic text-sm leading-6 text-center">"The template’s quality is top-notch and the
+            support team is quick to help. A truly seamless experience!"</p>
+        </div>
+        <div
+          class="flex flex-col items-center justify-center space-y-6 border border-btnbg border-dashed rounded-xl p-10">
+          <div class="">
+            <img src="./img/user-3.jpg" class="w-16 h-16 rounded-full object-cover" alt="">
+          </div>
+          <div class="flex space-x-1">
+            <img src="./img/star-svgrepo-com.svg" class="w-5 object-cover" alt="">
+            <img src="./img/star-svgrepo-com.svg" class="w-5 object-cover" alt="">
+            <img src="./img/star-svgrepo-com.svg" class="w-5 object-cover" alt="">
+            <img src="./img/star-svgrepo-com.svg" class="w-5 object-cover" alt="">
+            <img src="./img/star-svgrepo-com.svg" class="w-5 object-cover" alt="">
+          </div>
+          <h4 class="text-lg text-headingColor tracking-wide dark:text-darkheading font-semibold">Outstanding experience
+          </h4>
+          <p class="text-graysubtext italic text-sm leading-6 text-center">""Everything from setup to customization was
+            smooth and easy. The support team went above and beyond!"</p>
+        </div>
+      </div>
+
+
+
+
+
+      <div
+        class="grid grid-cols-2 space-y-5 place-items-center justify-items-center  sm:flex flex-col sm:flex-row justify-between w-full mt-16">
+
+        <img src="./img/landinImg/01.svg" class="w-[150px] object-cover  md:w-[200px]" alt="">
+
+        <img src="./img/landinImg/02.svg" class="w-[150px] object-cover md:w-[200px]" alt="">
+
+        <img src="./img/landinImg/03.svg" class="w-[150px] object-cover md:w-[200px]" alt="">
+
+        <img src="./img/landinImg/04.svg" class="w-[150px] object-cover md:w-[200px]" alt="">
+      </div>
+      <div
+        class="grid grid-cols-2 space-y-5 place-items-center sm:flex flex-col sm:flex-row justify-between sm:w-2/3 mx-auto mt-8">
+        <img src="./img/landinImg/05.svg" class="w-[150px] object-cover md:w-[200px]" alt="">
+
+        <img src="./img/landinImg/06.svg" class="w-[150px] object-cover md:w-[200px]" alt="">
+
+        <img src="./img/landinImg/07.svg" class="w-[150px] object-cover md:w-[200px]" alt="">
+      </div>
+
+    </div>
+    </div>
+    </div>
+  </section>
+
+    <section class="py-24 bg-lightrgb/50 dark:bg-darkbgtopbar">
+    <div class="container">
+      <!--CENTER HEADING -->
+      <div class="text-center space-y-6">
+        <span class="text-sm text-center inline-block tracking-wide text-gray-500 dark:text-gray-300">📞 Get in Touch</span>
+        <h1 class="text-gray-700 tracking-wide text-2xl font-bold dark:text-gray-200">
+          We’d Love to Hear From 
+          <span class="text-btnbg">You</span> 
+        </h1>
+      </div>
+
+      <!--Contact Info-->
+      <div class="space-y-5">
+        <!--Items-->
+        <div class="flex">
+          <span class="text-xl text-[#43bfe5] bg-[#43bfe5]/30 h-10 w-10 rounded-full inline-flex justify-center items-center mr-4" ><i class="fa-solid fa-phone"></i></span>
+        <div class="space-y-2">
+          <p class="text-graysubtext text-sm tracking-wide font-semibold">
+Contact Numbers</p>
+  <p class="text-headingColor text-sm tracking-wide font-bold">
++880 1743 869811</p>
+ <p class="text-headingColor text-sm tracking-wide font-bold">
++880 1854 100158</p>
+        </div>
+        </div>
+        <div class="flex">
+          <span class="text-xl text-[#43bfe5] bg-[#43bfe5]/30 h-10 w-10 rounded-full inline-flex justify-center items-center mr-4" ><i class="fa-regular fa-envelope"></i></span>
+        <div class="space-y-2">
+          <p class="text-graysubtext text-sm tracking-wide font-semibold">
+Email</p>
+  <p class="text-headingColor text-sm tracking-wide font-bold">
+rohanrahmanjs@gmail.com</p>
+ <p class="text-headingColor text-sm tracking-wide font-bold">
+support@gmail.com</p>
+        </div>
+        </div>
+        <div class="flex">
+          <span class="text-xl text-[#43bfe5] bg-[#43bfe5]/30 h-10 w-10 rounded-full inline-flex justify-center items-center mr-4" ><i class="fa-solid fa-location-dot"></i></span>
+        <div class="space-y-2">
+          <p class="text-graysubtext text-sm tracking-wide font-semibold">
+Addres</p>
+  <p class="text-headingColor text-sm tracking-wide font-bold">
+UBold HQ, 500 Innovation Drive, Suite 200, Metropolis, NY 10101, USA</p>
+
+        </div>
+        </div>
+      </div>
+
+      <form class="border border-btnbg border-dashed rounded-xl p-12 space-y-6 mt-8" action="#">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <label for="name" class="text-sm tracking-tight text-headingColor font-semibold dark:text-gray-200 inline-block mb-2">Full Name</label>
+            <input type="text" id="name" class="bg-lightrgb/90 dark:bg-darklisthover dark:text-gray-200 font-semibold h-11 p-2 w-full rounded-md border border-transparent hover:border-sky-400  outline-0 text-headingColor text-sm 
+         focus:ring-1 focus:ring-sky-400 " placeholder="Enter Your Full Name">
+          </div>
+          <div>
+            <label for="email" class="text-sm tracking-tight text-headingColor font-semibold dark:text-gray-200 mb-2 inline-block">Email Address</label>
+            <input type="text" id="email" class="bg-lightrgb/90 dark:bg-darklisthover dark:text-gray-200 font-semibold  h-11 p-2 w-full rounded-md border border-transparent hover:border-sky-400  outline-0 text-headingColor text-sm 
+         focus:ring-1 focus:ring-sky-400 " placeholder="Enter Your email">
+          </div>
+        </div>
+        <div>
+            <label for="subject" class="text-sm tracking-tight text-headingColor font-semibold dark:text-gray-200 mb-2 inline-block">Subject</label>
+            <input type="text" id="subject" class="bg-lightrgb/90 dark:bg-darklisthover dark:text-gray-200 font-semibold  h-11 p-2 w-full rounded-md border border-transparent hover:border-sky-400  outline-0 text-headingColor text-sm 
+         focus:ring-1 focus:ring-sky-400 " placeholder="What's is the reason for contact?">
+          </div>
+          <div>
+            <label for="message" class="text-sm tracking-tight text-headingColor font-semibold dark:text-gray-200 mb-2 inline-block">Message</label>
+            <textarea type="text" id="message" class="bg-lightrgb/90 dark:bg-darklisthover dark:text-gray-200 font-semibold  p-2 w-full rounded-md border border-transparent hover:border-sky-400  outline-0 text-headingColor text-sm 
+         focus:ring-1 focus:ring-sky-400 h-28 " placeholder="What's is the reason for contact?"></textarea>
+          </div>
+      </form>
+      </div>
+    </section>
+
+<footer class="bg-darkbg py-24">
+  <div class="container grid grid-cols-2 md:grid-cols-5 gap-y-8 md:gap-4">
+    <div class="space-y-5 col-span-2">
+      <div class="logo flex justify-items-start space-x-3">
+        <img src="./img/logo-sm.png" loading="lazy" class="w-8 h-auto object-cover" alt="" />
+        <h2 class="text-white text-lg font-extrabold tracking-wide">
+          RohaNoor
+        </h2>
+      </div>
+      <p class="text-sm text-graysubtext tracking-wide leading-5 font-semibold">UBold is a best-selling admin dashboard template on ThemeForest, recognized for its clean design, versatility, and robust features. Create modern, responsive web applications effortlessly with this top-tier solution!</p>
+      <div class="space-x-3 text-center md:text-left">
+        
+        <a href="https://www.facebook.com/rakhinrohan" class="h-9 w-9 rounded-full text-lg border-btnbg border inline-flex justify-center items-center text-btnbg hover:text-white hover:bg-btnbg transition-all"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://github.com/rohanrahmanjs" class="h-9 w-9 rounded-full text-lg border-btnbg border inline-flex justify-center items-center text-btnbg hover:text-white hover:bg-btnbg transition-all"><i class="fa-brands fa-github"></i></a>
+        <a href="https://leetcode.com/u/rohanrahman/" class="h-9 w-9 rounded-full text-lg border-btnbg border inline-flex justify-center items-center text-btnbg hover:text-white hover:bg-btnbg transition-all"><i class="fa-solid fa-code"></i></a>
+          <a href="https://x.com/rohan_rahman00" class="h-9 w-9 rounded-full text-lg border-btnbg border inline-flex justify-center items-center text-btnbg hover:text-white hover:bg-btnbg transition-all"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+    <div class="space-y-5">
+      <h2 class="text-sm text-white tracking-wide font-semibold">Company</h2>
+      <ul>
+        <li><a href="#" class="text-graysubtext hover:text-btnbg transition-all tracking-wide text-sm font-semibold inline-block py-2">Our Story</a></li>
+        <li><a href="#" class="text-graysubtext hover:text-btnbg transition-all tracking-wide text-sm font-semibold inline-block py-2">Leadership Team</a></li>
+        <li><a href="#" class="text-graysubtext hover:text-btnbg transition-all tracking-wide text-sm font-semibold inline-block py-2">Careers </a></li>
+        <li><a href="#" class="text-graysubtext hover:text-btnbg transition-all tracking-wide text-sm font-semibold inline-block py-2">Press & Media </a></li>
+        <li><a href="#" class="text-graysubtext hover:text-btnbg transition-all tracking-wide text-sm font-semibold inline-block py-2">Investor Relations </a></li>
+        <li><a href="#" class="text-graysubtext hover:text-btnbg transition-all tracking-wide text-sm font-semibold inline-block py-2">Sustainability </a></li>
+      </ul>
+    </div>
+    <div class="space-y-5">
+      <h2 class="text-sm text-white tracking-wide font-semibold">Community</h2>
+      <ul>
+        <li><a href="#" class="text-graysubtext hover:text-btnbg transition-all tracking-wide text-sm font-semibold inline-block py-2">Community Forum</a></li>
+        <li><a href="#" class="text-graysubtext hover:text-btnbg transition-all tracking-wide text-sm font-semibold inline-block py-2">Events & Meetups</a></li>
+        <li><a href="#" class="text-graysubtext hover:text-btnbg transition-all tracking-wide text-sm font-semibold inline-block py-2">Ambassadors </a></li>
+        <li><a href="#" class="text-graysubtext hover:text-btnbg transition-all tracking-wide text-sm font-semibold inline-block py-2">Customer Stories</a></li>
+        <li><a href="#" class="text-graysubtext hover:text-btnbg transition-all tracking-wide text-sm font-semibold inline-block py-2">Open Source </a></li>
+        <li><a href="#" class="text-graysubtext hover:text-btnbg transition-all tracking-wide text-sm font-semibold inline-block py-2">Code of Conduct </a></li>
+      </ul>
+    </div>
+    <div class="space-y-5">
+      <h2 class="text-sm text-white tracking-wide font-semibold">Admin</h2>
+      <ul>
+        <li><a href="#" class="text-graysubtext hover:text-btnbg transition-all tracking-wide text-sm font-semibold inline-block py-2">Dashboard</a></li>
+        <li><a href="#" class="text-graysubtext hover:text-btnbg transition-all tracking-wide text-sm font-semibold inline-block py-2">User Management</a></li>
+        <li><a href="#" class="text-graysubtext hover:text-btnbg transition-all tracking-wide text-sm font-semibold inline-block py-2">Roles & Permissions </a></li>
+        <li><a href="#" class="text-graysubtext hover:text-btnbg transition-all tracking-wide text-sm font-semibold inline-block py-2">System Logs</a></li>
+        <li><a href="#" class="text-graysubtext hover:text-btnbg transition-all tracking-wide text-sm font-semibold inline-block py-2">Settings </a></li>
+        <li><a href="#" class="text-graysubtext hover:text-btnbg transition-all tracking-wide text-sm font-semibold inline-block py-2">API Access</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+
+  <script>
+    //landing page mobile menu
+    const btn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    btn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('left-0');
+    });
+
+    //darkEnable Disable
+    const moonBtn = document.getElementsByClassName('darkEnable')[0];
+    moonBtn.addEventListener('click', () => {
+      document.getElementsByTagName('body')[0].classList.toggle('dark');
+    });
+    const moonBtnm = document.getElementsByClassName('darkEnable')[1];
+    moonBtnm.addEventListener('click', () => {
+      document.getElementsByTagName('body')[0].classList.toggle('dark');
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import 'tailwindcss';
+@config '../tailwind.config.js';
+
+@theme {
+  --color-scheme: light dark;
+  --font-public: 'Public Sans', sans-serif;
+  --font-nunito: 'Nunito Sans', sans-serif;
+  --color-topbarBg: #38414a;
+  --color-darkheading: #aab8c5;
+  --color-darknormaltext: #8391a2;
+  --color-darklisthover: #272832;
+  --color-darkbg: #1e1f27;
+  --color-darkbgtopbar: #252630;
+  --color-graylist: #6c757d;
+  --color-graysubtext: #9ba6b7;
+  --color-headingColor: #4c4c5c;
+  --color-btnbg: #6658dd;
+  --color-btnbgsecondary: #e4ec59;
+  --color-lightrgb:rgb(238,242,247);
+  --color-darkrgb:rgb(49,58,70),
+  --animate-spinslow: spin 3s linear infinite;
+  --animate-pingslow: ping 3s linear infinite;
+}
+
+.container {
+  @apply max-w-[95%] lg:max-w-[85%] mx-auto;
+}
+a,
+button,
+p,
+li,span {
+  @apply font-nunito;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  @apply font-public;
+}
+
+/* Mobile Menu Styles with Blur Effect */
+@media (max-width: 1023px) {
+  aside {
+    position: fixed;
+    left: -100%;
+    top: 0;
+    height: 100vh;
+    width: 280px;
+    z-index: 50;
+    transition: left 0.3s ease-in-out;
+    display: block !important;
+    box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  }
+
+  aside.mobile-menu-open {
+    left: 0;
+  }
+
+  .blur-content {
+    filter: blur(4px);
+    pointer-events: none;
+    transition: filter 0.3s ease-in-out;
+  }
+
+  .blur-content::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.2);
+    z-index: 40;
+  }
+}
+
+/* Ensure proper layout on larger screens */
+@media (min-width: 1024px) {
+  aside {
+    position: static;
+  }
+
+  .blur-content {
+    filter: none !important;
+  }
+
+  .blur-content::after {
+    display: none;
+  }
+}
+
+/* Landing page */
